@@ -1,0 +1,51 @@
+{
+  "title": "4 个人、没有模型没有算力：Open Code 是怎么跑成一门生意的",
+  "lead": "那天下午，Open Code 的四个人同时收到一封邮件。发件人是他们最大的模型供应商 DeepSeek。邮件很短：你们的调用量已经超过了我们能为你们预留的全部算力，短期内无法扩容。四个人盯着屏幕。他们做的编程智能体没有自己的模型，连一台服务器都没有。所有的智能，都是从别人那里转手卖出去的。现在，上游把水龙头关了。",
+  "cover_image_prompt": "A small startup office with four desks, laptops, and a server rack glowing with B300 chips, light trails representing data flow and the passage of time, in a dark room illuminated by blue and amber lights.",
+  "sections": [
+    {
+      "heading": "没有模型的日子",
+      "content": "Open Code 刚起步的时候，四个人连白板都没买齐。办公室是租的，桌子是二手的，最值钱的家当是四台笔记本电脑。他们做了一个编程套餐，用户按月付费，可以在编辑器里调用大模型写代码、修 bug。套餐背后没有自己的模型。用户每问一次，请求就被转发到 Anthropic 的 Claude、DeepSeek 或者其他厂商的 API。Open Code 赚的是批发和零售之间的差价。\n\n这个模式没什么技术壁垒。任何一个懂 API 对接的工程师，花一个周末就能搭出原型。但四个人做对了一件事：他们把套餐价格压得足够低，低到个人开发者愿意掏钱，同时把可用模型的数量堆得足够多。用户不需要比较哪个模型好，Open Code 自动路由。到 2026 年夏天，这套转手生意做到了每月 1300 万活跃用户。据行业报道，这个数字让一些自研模型的公司都侧目。\n\n但风险明摆着。这栋楼盖在别人的地基上。上游模型厂商每提高一次 API 价格，利润就被削薄一层。更麻烦的是算力。他们卖出去的每一次调用，消耗的都是供应商的 GPU。用量小的时候，供应商乐得多一个出货渠道。用量大到千万级别，事情就变了。"
+    },
+    {
+      "heading": "水龙头关了",
+      "content": "2026 年第三季度，上游的警告变成了最后通牒。DeepSeek 的客户支持发来邮件，措辞客气但意思明确：你们的调用量增长太快，我们内部的算力池已经跟不上了，继续无限扩容不现实。几乎同一时间，另外两家模型厂商也更新了 API 配额政策，超出部分要么排队等待，要么按更高的阶梯价格计费。\n\n四个人算了一笔账。如果按照新的阶梯价格，毛利会被吃掉一大半，涨价可能丢掉用户。如果限流，等于把市场拱手让人。剩下一条路：自己买芯片，自己跑模型推理。这条路他们从来没走过。四个人都是软件背景，没人摸过服务器机房，更没调过 GPU 集群。但他们查到一个关键信息：从美国采购 B300 芯片，对他们这样的小公司没有出口限制。只要有钱，就能买到。\n\n他们凑了能凑到的所有钱，订了第一批 B300。货还没到，四个人已经在网上翻文档、看教程，试着在纸上画集群架构。他们知道，接下来要补的课，比写代码难得多。"
+    },
+    {
+      "heading": "自己点亮那排灯",
+      "content": "芯片到货那天，四个人拆开包装，像拆一堆昂贵的乐高。他们没有机房，临时租了一个机柜；没有运维工具，开源方案一个一个试。模型推理部署的文档读起来像天书。头两周，集群没稳定运行超过两小时。要么内存溢出，要么延迟飙到用户不可接受。\n\n但他们没有退路。上游的配额一天天收紧，用户投诉在堆积。四个人轮流睡在办公室，一个人盯集群日志，另外三个人改配置、调参数、读论文。一个月后，他们摸索出一套自己的推理部署方案：用一小批 B300 专门跑 DeepSeek 的开源模型，通过缓存、批处理和路由优化，把单卡吞吐量做到远高于通用云厂商的默认配置。结果让他们自己都意外：这一小批卡，就扛住了原来需要上游大量算力才能支撑的调用量。\n\n运维水平当然还比不上 AWS 或阿里云。故障恢复靠手动，监控报警偶尔漏报。但账算得过来：自建推理的成本，比买 API 更低。最关键的是，水龙头现在握在自己手里。"
+    },
+    {
+      "heading": "灯亮起来之后",
+      "content": "Open Code 的生意活下来了。到 2026 年底，他们的自建算力已经能覆盖大部分用户调用，毛利回升，团队终于有余力扩充人手。\n\n但这条路一旦跑通，就不再是秘密。开源模型的能力是公开的，B300 芯片的采购渠道也不难找。只要有利可图，其他团队完全可以复制这套打法。云厂商也在调整策略，开始提供更便宜的推理托管服务，试图把小玩家挤出去。\n\n更悬的风险在华盛顿。据行业消息，Anthropic 正在游说白宫，推动一项限制：禁止在美国出口的芯片上运行中国开源模型。如果这种政策落地，Open Code 用美国芯片跑 DeepSeek 的路径可能被直接切断。四个人对此无能为力。他们能做的，只是在办公室角落的机柜里，让那一排 B300 的指示灯继续闪烁。\n\n那些灯比白宫会议室里的草案更早亮起来。至于能亮多久，没有人知道。"
+    }
+  ],
+  "tips": "Open Code 的路径建立在开源模型持续开放的前提下。如果核心模型转向闭源，或者政策封堵成真，这套转售加自建的玩法就会失效。本文所述用户数字为行业报道口径，未经官方完全确证。",
+  "image_prompts": [
+    "A developer's hands on a laptop keyboard, screen showing code and API connections to multiple AI model logos, light trails flowing from the screen into the air, symbolizing the early stage of aggregating models.",
+    "A computer screen displaying an email notification from a model provider with a warning icon, the background showing server racks with red warning lights, light trails turning from blue to red, indicating supply bottleneck.",
+    "A person kneeling beside an open server rack, installing a B300 chip, with manuals and tools scattered, light trails flowing from the chip into the rack, symbolizing the transfer of knowledge and power.",
+    "A small office with a server rack glowing with steady blue lights, in the background a faint, blurry image of the White House, light trails connecting the rack to the distant building, contrasting the small team's success with looming policy risks."
+  ],
+  "metadata": {
+    "topic_id": 325,
+    "title_source": "issue",
+    "suggested_title": "4 个人、没有模型没有算力：Open Code 是怎么跑成一门生意的",
+    "writing_style": "story",
+    "style_code": "D6",
+    "style_name": "时间流",
+    "slot_id": "01",
+    "generated_at": "2026-11-30T05:38:04.543393+08:00",
+    "pipeline_version": 1,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp473TCNMCaX3gmOCREMMrAm16AzPbHs7VGnTr0K5EYYXAI",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp473TCNMCaX3gmOCREMMrAm16AzPbHs7VGnTr0K5EYYXAI",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 2,
+    "published_at": "2026-11-30T05:42:40.279027+08:00"
+  }
+}
