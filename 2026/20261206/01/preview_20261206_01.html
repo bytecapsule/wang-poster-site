@@ -1,0 +1,51 @@
+<!DOCTYPE html><html><head><title>从博士项目到1900亿美元：Databricks的开源飞轮</title><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/></head><body>
+<h1 style="font-size:1.35em;font-weight:700;color:#1a1a1a;margin:0 0 16px;line-height:1.4;">从博士项目到1900亿美元：Databricks的开源飞轮</h1>
+
+<section style="max-width:677px;margin:0 auto;font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#49433d;background:#fdfaf5;padding:8px 18px 36px;line-height:1.95;font-size:16px;">
+
+<div style="border-top:2px solid #b49b7d;background:#f4eee4;padding:20px 18px;margin:0 0 30px;border-radius:2px 2px 8px 8px;font-size:16px;color:#5b5147;line-height:1.95;">2026年8月，Databricks的融资电话被打爆了。CEO Ali Ghodsi原本只打算融10亿美元，结果一篇意外泄露的报道让意向资金冲到了150亿。他和董事会做了一个反常决定：只放进来50亿，把上百亿热钱退回。一家成立13年的软件公司，凭什么对资本说不？</div>
+
+<figure style="margin:20px 0;text-align:center;"><img src="image_20261206_01_01.jpg" alt="" loading="lazy" style="max-width:100%;border-radius:2px;"/></figure>
+<div style="margin:38px 0 0;padding-top:16px;border-top:1px solid #e4d9ca;"><span style="font-size:12px;letter-spacing:2px;color:#8a745c;">01</span></div>
+<h2 style="font-family:'Songti SC','Noto Serif CJK SC',SimSun,serif;font-size:22px;font-weight:600;color:#594b3e;margin:8px 0 20px;line-height:1.5;">20分钟与一个博士论文</h2>
+<p style="margin:0 0 20px;line-height:2;">2009年，伯克利AMPLab的博士生Matei Zaharia在做一个机器学习项目。每次数据迭代都要跑一次MapReduce，一次二十分钟到半小时。他等不下去，写了一个新工具，用内存缓存替代磁盘读写。迭代任务快了一到两个数量级。这个工具叫Spark。</p>
+<p style="margin:0 0 20px;line-height:2;">2010年开源，2013年进入Apache基金会，Zaharia的论文拿了2014年ACM博士论文奖。同年，Spark的七位核心作者一起创立Databricks，a16z投了1390万美元。前几年靠社区势能铺路：2014年只用云厂商十分之一的算力、三分之一的时间破了Yahoo的Graysort基准，办Spark Summit聚拢开发者。</p>
+<p style="margin:0 0 20px;line-height:2;">但商业上第一个判断就错了。团队一度认为产品能自己卖，结果企业用户需要大量专业服务团队进场，收入微薄，模式跑不通。</p>
+<figure style="margin:20px 0;text-align:center;"><img src="image_20261206_01_02.jpg" alt="" loading="lazy" style="max-width:100%;border-radius:2px;"/></figure>
+<div style="margin:38px 0 0;padding-top:16px;border-top:1px solid #e4d9ca;"><span style="font-size:12px;letter-spacing:2px;color:#8a745c;">02</span></div>
+<h2 style="font-family:'Songti SC','Noto Serif CJK SC',SimSun,serif;font-size:22px;font-weight:600;color:#594b3e;margin:8px 0 20px;line-height:1.5;">如果重来一遍</h2>
+<p style="margin:0 0 20px;line-height:2;">2015年，团队坐下来问了自己一个问题：如果我们知道今天的一切，重新做一遍会怎样？答案是把Spark里为博士生准备的无数旋钮砍掉，做成企业友好的引擎。这就是Delta，后来发展成Delta Lake，2019年开源并捐给Linux基金会。</p>
+<p style="margin:0 0 20px;line-height:2;">同时他们观察到机器学习生态太碎。每所大学、每家公司各出各的框架，IT部门根本接不住。于是做了MLflow做粘合剂，同样开源。Ghodsi后来回忆，那段时间他们意识到：企业用户要的不是一个更快的引擎，而是一个不需要几十个博士就能跑起来的平台。</p>
+<p style="margin:0 0 20px;line-height:2;">产品简化后，专业服务团队的需求开始下降。收入结构从人力转向软件订阅。</p>
+<figure style="margin:20px 0;text-align:center;"><img src="image_20261206_01_03.jpg" alt="" loading="lazy" style="max-width:100%;border-radius:2px;"/></figure>
+<div style="margin:38px 0 0;padding-top:16px;border-top:1px solid #e4d9ca;"><span style="font-size:12px;letter-spacing:2px;color:#8a745c;">03</span></div>
+<h2 style="font-family:'Songti SC','Noto Serif CJK SC',SimSun,serif;font-size:22px;font-weight:600;color:#594b3e;margin:8px 0 20px;line-height:1.5;">借一张企业入场券</h2>
+<p style="margin:0 0 20px;line-height:2;">2018年，微软把Azure Databricks做成第一方服务。这意味着微软的销售团队直接向企业客户推销Databricks，等于把全球企业渠道借给了这家创业公司。</p>
+<p style="margin:0 0 20px;line-height:2;">Ghodsi在访谈里说过，他们从AWS的模式里学到一件事：把标准开源送出去，但自己要成为运行这个标准最显眼的地方。微软的渠道让Databricks绕开了一个典型陷阱。其他开源公司——Elastic、Confluent、Redis Labs——都曾把核心代码开源，结果云厂商推出托管服务，直接抢走客户。Databricks却反向借力，因为微软卖的不只是Spark，而是一个深度集成的数据平台。</p>
+<p style="margin:0 0 20px;line-height:2;">同一年，Delta Lake开源。企业客户的数据开始大量沉淀在Delta格式上。</p>
+<figure style="margin:20px 0;text-align:center;"><img src="image_20261206_01_04.jpg" alt="" loading="lazy" style="max-width:100%;border-radius:2px;"/></figure>
+<div style="margin:38px 0 0;padding-top:16px;border-top:1px solid #e4d9ca;"><span style="font-size:12px;letter-spacing:2px;color:#8a745c;">04</span></div>
+<h2 style="font-family:'Songti SC','Noto Serif CJK SC',SimSun,serif;font-size:22px;font-weight:600;color:#594b3e;margin:8px 0 20px;line-height:1.5;">数据有重力</h2>
+<p style="margin:0 0 20px;line-height:2;">2020年前后，公司把故事讲成一个新词：湖仓一体。企业已经把海量数据堆进便宜的数据湖，但数据湖没法做结构化查询。传统做法是再建一套昂贵的数据仓库，两份数据、两个堆栈。Databricks的主张是把两者合一——数据还在客户自己的云存储里，格式开源，在上面直接长出BI和AI能力。</p>
+<p style="margin:0 0 20px;line-height:2;">Ghodsi有个比喻：数据有重力。存在数据湖里的数据越多，越难搬走，算力会向数据靠拢。这个品类名后来成了行业通用词。</p>
+<p style="margin:0 0 20px;line-height:2;">估值开始飙升。2021年380亿美元，2024年620亿，2025年1340亿。同时收购线拉出来：2023年约13亿美元买下MosaicML做生成式AI训练；2024年买下Iceberg创始人团队Tabular；2025年约10亿美元买下Neon，做serverless数据库基座。从大数据处理向AI平台的叙事切换，有产品收购做底子，不全是融资故事。</p>
+<figure style="margin:20px 0;text-align:center;"><img src="image_20261206_01_05.jpg" alt="" loading="lazy" style="max-width:100%;border-radius:2px;"/></figure>
+<div style="margin:38px 0 0;padding-top:16px;border-top:1px solid #e4d9ca;"><span style="font-size:12px;letter-spacing:2px;color:#8a745c;">05</span></div>
+<h2 style="font-family:'Songti SC','Noto Serif CJK SC',SimSun,serif;font-size:22px;font-weight:600;color:#594b3e;margin:8px 0 20px;line-height:1.5;">飞轮转起来之后</h2>
+<p style="margin:0 0 20px;line-height:2;">2026年8月那轮融资，公司年化收入已经70亿美元，同比增长80%，现金流转正。他们只想融10亿补强资产负债表。结果The Information在开会期间发了一篇报道，电话被打爆，意向资金到了150亿。Ghodsi和董事会最终只放进来50亿，拒绝了上百亿。不是嫌钱多，是不想为多余的钱出让更多股权、得罪排队但进不了场的长期股东。</p>
+<p style="margin:0 0 20px;line-height:2;">这轮估值1900亿美元。a16z的合伙人总结过：论点从来不是Spark，是飞轮。把标准送出去——Spark、Delta Lake、MLflow——自己成为运行它最显眼的地方。</p>
+<p style="margin:0 0 20px;line-height:2;">飞轮转到现在，下一步的叙事是模型在数据边界内训练。企业不再把数据搬去训练模型，而是让模型跑到数据所在的地方。这个承诺能不能兑现，飞轮还转不转得下去，是1900亿估值真正的赌注。</p>
+
+<div style="background:#f4eee4;border-top:1px solid #d9cbbb;padding:16px 16px;margin-top:36px;border-radius:0 6px 6px 0;">
+<p style="margin:0 0 6px;font-size:14px;font-weight:600;color:#806d57;">余波</p>
+<p style="margin:0;font-size:14px;color:#655d54;line-height:1.9;">开源飞轮不是万能公式。Elastic、Confluent都曾把核心开源，却被云厂商的托管服务挤压。Databricks能反向借力，靠的是产品深度和微软这样的渠道伙伴。但数据重力是防御还是幻觉？格式开源、客户数据在自己云里，理论上随时可以走——留人的是产品力、生态，还是迁移成本？1900亿估值对应约27倍PS，市场押注的是AI数据平台的未来，不是大数据处理的过去。</p>
+</div>
+
+
+
+<div style="text-align:center;margin-top:32px;padding-top:20px;border-top:1px solid #e6dac8;">
+<p style="font-size:13px;color:#ae9a81;margin:0;font-weight:400;">小汪老师的成长观察笔记</p>
+</div>
+
+</section>
+</body></html>

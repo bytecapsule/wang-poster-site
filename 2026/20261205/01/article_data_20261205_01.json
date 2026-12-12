@@ -1,0 +1,46 @@
+{
+  "title": "AI 加供给不加需求：代码多了，买单的没多",
+  "lead": "「正常，继续交给 AI 改。」\n\n一个安全行业的技术群里，有人贴出内部产品的漏洞报告。代码是 AI 写的，审查也是 AI 做的，扫描和人工测试走了一遍，漏洞还是不少。群里的反应平静得反常：没人追问模型能力，没人提议换工具，结论就是继续让 AI 改。这句话把一场更大的错位撬了出来：AI 让写代码变得前所未有的快，但愿意为软件签字买单、能为安全兜底的人，并没有变多。",
+  "cover_image_prompt": "A vintage computer terminal screen displaying lines of code, next to a wicker basket filled with exactly 13 eggs, on a wooden desk with old manuals and a coffee mug, dim warm lighting.",
+  "sections": [
+    {
+      "heading": "代码洪水，需求细流",
+      "content": "过去两年，AI 编程工具从辅助补全进化到能独立完成模块。一家安全公司的产品，从核心逻辑到测试用例，大部分代码由 AI 生成，审查环节也交给 AI 做第一道把关。听起来效率极高，但漏洞报告摆在眼前：该漏的还是漏了。\n\n这不止是一家公司的问题。2026 年 5 月，NBER 发布了一份工作论文，追踪约十万名开发者。数据显示，使用 AI 工具后，代码行数增加到原来的 17.3 倍，但最终软件发布量仅增加约 30%。哈佛与 Jellyfish 的研究覆盖 718 家企业，时间跨度五年：AI 智能体让代码行数上涨 30%，工单解决量只涨了 12%；代码评审时长增加 49%，需要修改的 PR 数量翻了一倍。Okta 的实地研究甚至发现，个人周工时从 44.8 小时降到 40.8 小时，但月 PR 数和代码量没有统计上显著的变化。研究者称此为「效率-吞吐量鸿沟」：个人感觉更省力了，团队的产出却没有实质提高。\n\n这些数字指向同一个事实：AI 让「写」变得极快，但「交付」并没有同步加速。代码行数暴涨，很大一部分是试错、重写和废弃的产物。AI 生成十个方案，人类可能只选一个，其余九个成了数字垃圾。评审时长增加，说明人类花在理解和验证上的时间反而更多了——生成快了，把关慢了。代码像洪水一样涌出来，但真正进入生产环境、被用户用起来的功能，增长只是一条细流。\n\n多出来的产能去了哪里？一部分被内部消耗，AI 生成的方案十有八九被丢弃；一部分可能冲向价格战，劳动密集型的开发模式经济性下降，一些外包团队用 AI 以极低成本接单，但交付质量参差不齐，客户开始警惕。供给侧的狂欢，在需求侧撞上了一堵看不见的墙。"
+    },
+    {
+      "heading": "谁来看懂，谁来买单",
+      "content": "那堵墙是什么？群聊里的讨论给出了几条线索。\n\n一位工程师说，能看懂老系统代码的人越来越少。十年前的核心系统，逻辑复杂，文档缺失，新入行的人直接面对 AI 生成的抽象层，很少有人愿意向下挖。当系统出问题时，能定位到根因的人手不足，修复往往变成「让 AI 重写这一段」。重写又引入新的不确定，循环往复。\n\n另一位补充了人才结构的问题：初中级工程师普遍被高端模型超过，写代码的速度、广度都比不上 AI，但初中级人群是高级人才的来源。高级工程师不是凭空产生的，他们需要从阅读代码、修改 bug、理解系统架构的日常工作中积累判断力。如果初中级岗位被压缩，未来谁来审查 AI 的产出？谁来拍板上线？这不是一个十年后才浮现的问题，现在入行的新人，正在失去那些培养判断力的基础岗位。\n\n更根本的是，AI 能写代码，但不能消费代码。消费代码，不只是运行它，而是决定它该不该存在：这个功能解决什么问题？值得投入多少资源？上线后出了故障，谁负责？AI 没有欲望，也没有责任，它只能根据提示生成文本。一个软件项目从立项到交付，中间有无数次微小的判断——取舍、权衡、拒绝——这些判断必须由人来做。买单的人、签字的人、半夜被叫起来修故障的人，他们的数量并没有因为 AI 而增加。代码可以无限生成，但人类组织的决策带宽和风险承受能力是有限的。\n\n结果就是大量 AI 生成的代码被废弃、被重写，或者进入一个循环：AI 写，AI 审，发现问题，再交给 AI 改，直到有人喊停。安全公司的群聊里，那句「正常，继续交给 AI 改」之所以平静，未必是信任 AI，更像是承认了一个现实：能兜底的人手不够，只能赌 AI 下一次能改对。"
+    },
+    {
+      "heading": "黑盒套黑盒，谁来兜底",
+      "content": "群聊里还有一个非正式测试：让十几个国内外顶级模型画一篮 13 个鸡蛋，只有一个版本数对了。细节精确性的短板，在生成代码时同样存在。一个函数的参数边界、一个异常处理的分支，AI 可能写得飞快，但漏掉一个条件，就是漏洞。安全公司自己的产品，AI 写、AI 审、扫描加人工测试，依然查出漏洞，正是这种短板的现实映射。\n\n安全行业的人自然想到治理。群聊里有人推演，未来 AI 可能像核电一样需要持证使用、严格监管。这个类比有它的吸引力：核电能量巨大，事故后果严重，所以从设计、建造到运行都有严格的许可和审查。AI 的「能量」是生成能力，「事故」是安全事件、系统崩溃、数据泄露。但核电的危险可以物理度量，AI 的边界在哪里？一个模型生成漏洞的概率，能像核电站的故障树一样被量化吗？谁来确定持证的门槛？目前没有答案。\n\n更紧迫的问题是，「用 AI 审查 AI」的链条末端必须有人。如果看得懂代码的人持续减少，这个递归就没有出口。群聊里多数人的共识是：核心系统不宜用 AI 开发，但可以用 AI 审查和漏扫；稳定安全比迭代速度更重要。这或许是一种务实的分层：把 AI 关在外围，核心留给人类。但分界线划在哪里，本身就是一个需要人类判断的问题。而具备这种判断力的人，正是前面提到的人才断层中最稀缺的那一层。"
+    }
+  ],
+  "tips": "群聊里还提到了人才供应链的断层。初中级工程师需求下降，高级人才的培养路径却没有替代方案。这不是一个几年就能自然修复的问题，更像是一个结构性转变：软件行业过去依靠金字塔式的人才梯队，AI 正在削平塔基。行业可能会分化成两类：用 AI 快速迭代的外围应用，和严格限制 AI 的核心系统。但谁来培养那些能驾驭核心系统的人？这个问题比代码行数翻倍更难回答。至于核电式监管，目前还是从业者的推演，没有政策依据。但群聊里的讨论至少提醒了一件事：当供给能力超过社会的消化速度，治理的滞后就不再是技术问题，而是风险本身。",
+  "image_prompts": [
+    "An old mainframe computer room with reel-to-reel tape drives, a waterfall of printed code on continuous paper spilling onto the floor, a single red telephone on the desk.",
+    "A 1950s-style office with a row of engineers at wooden desks reviewing stacks of code printouts, one person holding a red pen, a black rotary phone, and a sign that reads 'Quality Assurance' in faded letters.",
+    "A vintage nuclear power plant control room with analog gauges, warning lights, and a large red button, merged with a computer terminal showing a recursive loop of AI code reviewing itself, an old radiation safety manual open on the console."
+  ],
+  "metadata": {
+    "topic_id": 329,
+    "title_source": "issue",
+    "suggested_title": "AI 加供给不加需求：代码多了，买单的没多",
+    "writing_style": "narrative",
+    "style_code": "D1",
+    "style_name": "复古文物",
+    "slot_id": "01",
+    "generated_at": "2026-12-05T05:53:44.125955+08:00",
+    "pipeline_version": 1,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp475ME_ThL3wjvQ1Hncm2PIhbEF2-nktoPXjXUJinXRkb3",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp475ME_ThL3wjvQ1Hncm2PIhbEF2-nktoPXjXUJinXRkb3",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 2,
+    "published_at": "2026-12-05T05:57:09.978577+08:00"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "title": "对「AI 突破性发现」的幻想，与懂行程度成反比",
+  "lead": "打开新闻网站，“AI发现新抗生素”“AI证明数学定理”“AI颠覆材料科学”的标题一个接一个。但点进论文原文，或者找一线研究者聊几句，听到的往往是另一套话：“仍需进一步验证”“不能直接推广”“只是一个候选”。同一项技术，两边的温度差得离谱。这个温差从哪里来？",
+  "cover_image_prompt": "A futuristic cyberpunk city with towering neon-lit skyscrapers, giant holographic screens displaying sensational AI breakthrough news headlines, while a small, dimly lit research lab is tucked away in an alley, its windows glowing faintly.",
+  "sections": [
+    {
+      "heading": "热度从哪来",
+      "content": "如果你只看科技新闻，会觉得人工智能已经在实验室里横冲直撞，今天发现新药，明天证明定理，后天发明新材料。这些标题不是完全捏造，但它们把一件需要十年验证的事，压缩成了一次点击。\n\n真实的情况是另一副样子。翻开那些被媒体引用的论文，作者们用的词极其克制：“仍需进一步验证”“不能直接推广到其他体系”“本工作仅为概念验证”。越靠近一线的研究者，话越保守；离得越远的人，调门越高。同一个技术，温度差来自距离。\n\n这个温差背后有一个更具体的规律：对AI突破性发现的幻想程度，与懂行程度成反比。要理解这个规律，得先把围观的人分成三类。只懂AI不懂科研的人，只懂科研不懂AI的人，两者都不懂的人。每一类人缺的东西不一样，幻想的形状也就不一样。"
+    },
+    {
+      "heading": "三种缺口，三种幻想",
+      "content": "先看只懂AI不懂科研的人。他们熟悉模型的能耐，看过生成文本、生成图像、生成代码，很容易把“生成”当成“发现”。输入一个提示词，模型吐出一串结果，看起来就像找到了答案。但科研不是这样运转的。一项突破性发现至少包含四个环节：定义问题、生成假设、实验验证、理论解释。AI目前能参与的，主要是生成假设这一步，而且生成的候选还需要人工筛选，因为模型输出本身不可靠。\n\nDeepMind在2023年发布的FunSearch是一个好例子。它用大语言模型生成数学问题的候选解，再用进化算法筛选，最后一步由数学家确认哪些是真正有效的。论文标题用的是“搜索”，不是“证明”。那个确认的动作，是人做的。只懂AI的人如果只看到模型跑出了结果，没看到后面筛选和验证的漫长链条，就会误以为AI已经自动完成了发现。\n\n第二类是只懂科研不懂AI的人。他们熟悉自己领域的验证标准，知道从候选到结论有多远，因此对AI的成果容易产生两种反应：要么觉得全是炒作，要么恐慌自己要被替代。这两种反应表面相反，根源却相同：都低估了AI在假设生成环节的加速价值。\n\n一个化学家如果手动设计分子，一年只能试几十个；AI辅助生成可以一天给出上万个候选，其中可能有几个值得做实验。这个加速是真实的，但它不替代后续的验证，也不替代人类对问题的定义。只懂科研的人如果只看到AI输出不可靠，没看到它探索搜索空间的能力，就会错过一个有用的工具。反过来，如果只看到加速，没看到验证的不可省略，就会恐慌。两种都是信息缺口造成的幻想。\n\n第三类是两者都不懂的人，他们离一线最远，信息缺口最大，幻想也最肥。对他们来说，整个科研过程被压缩成一句话：“AI干出了什么”。媒体标题正好提供了这句话。他们不会去读论文的方法部分，不知道“发现候选”和“完成发现”之间隔着多少年、多少实验、多少失败。一旦某个AI候选在后续实验中失败，他们又容易转向另一个极端，觉得AI全是骗局。这种摇摆本身就是幻想的结构：把复杂过程简化成一个开关，开的时候无比兴奋，关的时候彻底否定。"
+    },
+    {
+      "heading": "突破的真正形状",
+      "content": "说这些不是为了否定AI在科研里的价值。正好相反，把幻想拆掉，才能看清真正的突破是怎么发生的。\n\nAlphaFold2是公认的AI科学突破，它的确做到了蛋白质结构预测接近实验精度，后来的诺贝尔化学奖也与此有关。但拆开这个突破的组成，会发现AI并不是单枪匹马干成了这件事。\n\n问题定义来自结构生物学数十年的积累。CASP竞赛提供了一个明确的评估框架，蛋白质数据库提供了大量已知结构用于训练。验证靠的是实验结构测定，解释靠的是领域专家对蛋白质折叠原理的理解。DeepMind团队里不仅有AI工程师，还有真正懂生物化学的人。AI在这里的角色是加速器：它把从氨基酸序列到三维结构的映射学到了一个前所未有的精度，但问题是人类定义的，答案是实验确认的，意义是专家解释的。没有这些环节，模型输出只是一串坐标数字。\n\n这个模式才是目前AI参与科研的真实形状：领域专家定义问题，AI加速假设生成，实验验证，专家解释。AI能做的那一部分确实越来越强，但另外三部分没有消失，也不会消失。\n\n真正用AI做出突破的团队，最清楚这个边界。他们的论文里，最保守的那一段往往写在讨论部分：“本方法仍需进一步验证”“不能直接推广到其他体系”“实际应用仍面临若干挑战”。这十几个字，就是懂得边界的人与幻想的人之间的分界线。读到这些字的人，和只读新闻标题的人，看到的是两个不同的世界。"
+    }
+  ],
+  "tips": "这种幻想不只是公众才有。一些投资决策、政策讨论里，也能看到类似的温度差。当“AI自动发现”被当作一个已实现的事实，资源就容易流向那些最会讲故事的团队，而不是最懂得写“仍需验证”的团队。信息差喂大的不只是期待，还有代价。",
+  "image_prompts": [
+    "A cyberpunk cityscape at night with a massive holographic billboard displaying sensational headlines about AI discoveries, while a small research lab with dim lights is visible in the foreground, a scientist working inside.",
+    "Three silhouetted figures in a neon-lit cyberpunk alley, each representing a different type of person: a tech enthusiast staring at a glowing AI screen, a traditional scientist holding a lab flask, and a passerby looking at a giant media screen, all with different expressions of misunderstanding.",
+    "Inside a futuristic laboratory with holographic protein structures floating above a workstation, a diverse team of researchers in lab coats and casual wear collaborating, with a cyberpunk city skyline visible through large windows, emphasizing the blend of AI and human expertise."
+  ],
+  "metadata": {
+    "topic_id": 326,
+    "title_source": "issue",
+    "suggested_title": "对「AI 突破性发现」的幻想，与懂行程度成反比",
+    "writing_style": "narrative",
+    "style_code": "G1",
+    "style_name": "赛博朋克城市",
+    "slot_id": "01",
+    "generated_at": "2026-12-01T12:33:22.055610+08:00",
+    "pipeline_version": 1,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp47-x-bg8HaPyot26V2jY3x404p8-kN6V9C1G6CBc2oCpd",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp47-x-bg8HaPyot26V2jY3x404p8-kN6V9C1G6CBc2oCpd",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 1,
+    "published_at": "2026-12-01T12:35:39.248702+08:00"
+  }
+}
