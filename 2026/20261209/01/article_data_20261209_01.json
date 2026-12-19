@@ -1,0 +1,51 @@
+{
+  "title": "给全民发钱这个想法，为什么两百年没落地",
+  "lead": "1797年，英国人托马斯·斯宾塞自费印了一本小册子，叫《婴儿的权利》。他在里面提了一个方案：每个新生儿都应该从政府那里领到一笔钱，之后终生定期发放，不问贫富，不设条件。这本册子几乎没人读，斯宾塞死的时候身无分文。但他的方案没有死。两百多年里，它每隔几十年就被人重新发明一次，每次换一个新名字，每次都在人们害怕某种新技术抢走饭碗的时候浮出水面。最近一次，它叫UBI。",
+  "cover_image_prompt": "A classical oil portrait of an anonymous figure in 18th-century attire holding a shining coin, with fading shadows of Thomas Spence, Thomas Paine, Milton Friedman, and Sam Altman behind him, symbolizing the recurring idea of universal basic income.",
+  "sections": [
+    {
+      "heading": "最早的方案，最深的遗忘",
+      "content": "斯宾塞的方案里，钱从土地税里出。他的逻辑很简单：土地是所有人的共同财产，被少数人圈占了，就应该给每个人分红。同一年，托马斯·潘恩出版了《土地正义》，主张21岁给一笔钱，50岁后每年给年金。潘恩是《常识》的作者，名气极大，他的版本被广泛讨论。斯宾塞则迅速被遗忘，连名字都没留下。\n\n但思想史学者后来考证，斯宾塞才是第一个提出无条件、周期性现金转移的人。他才是这个想法的真正发明者。\n\n为什么偏偏是1797年？英国圈地运动正把大量农民赶出土地，人们第一次大规模感受到一种新的恐惧：不是你不努力，是没地方让你努力。斯宾塞和潘恩的方案，都是对土地私有化的回应。此后整个19世纪，每当类似的恐慌出现，就有人重新发明这个想法。1848年，比利时人Joseph Charlier又写了一份方案；19世纪末，美国人亨利·乔治用土地税的主张再次接近它。每一次都是同一张药方，每一次都是因为同一种病。"
+    },
+    {
+      "heading": "差10票",
+      "content": "20世纪60年代，计算机开始走进办公室，未来学家在报纸上警告：自动化会让工人大规模失业。这个想法又一次被捞起来，这次换了新包装。\n\n经济学家米尔顿·弗里德曼提出“负所得税”：收入低于一定线的人不但不交税，还能从政府领钱。本质上和斯宾塞的方案一样，但听起来更像税务改革，更容易让保守派接受。诺贝尔奖得主詹姆斯·托宾、约翰·米德都公开支持，马丁·路德·金把它写进民权议程，说无条件收入是消除贫困的最终手段。\n\n1969年，尼克松总统提出“家庭援助计划”，核心就是负所得税。众议院通过了，1971年送到参议院。它离成为法律只差10票。\n\n然后它死了。保守派议员说这是养懒汉，自由派说金额太低、附带条件太多。1972年大选，尼克松和民主党候选人麦戈文都不同程度支持发钱方案，但水门事件之后，政治气候全变了。一个离登顶只差10票的想法，沉进了海底，一沉就是几十年。"
+    },
+    {
+      "heading": "学术圈与全球实验",
+      "content": "1980年代，欧洲一群学者开始系统研究这个想法。1984年，英国成立了世界第一个基本收入研究组织。1986年，欧洲基本收入网络在比利时成立，哲学家范·帕里斯成了灵魂人物。他后来写了一本《基本收入》，成为这个领域的标准教科书。他们造出了“基本收入”这个正式名称，但公众几乎没听过。\n\n实验在各地零星展开。加拿大曼尼托巴省的“Mincome”实验在1970年代就做过，数据后来才被重新分析。芬兰在2017年给2000名失业者每月发560欧元，持续两年，结果就业率无显著变化，但受试者压力更小、幸福感更高。肯尼亚用GiveDirectly做长期随机对照，是发展中国家的首例。唯一常年运行的近似物是阿拉斯加石油分红：从1982年起，每个居民每年领一笔钱，数额随油价波动，多的时候一年一两千美元。\n\n这些实验产出了温和的数据：就业率轻微下降，但人们的健康、教育指标在改善。可是没有任何一个国家把它变成全国政策。它活着，但活得很边缘。"
+    },
+    {
+      "heading": "AI时代，旧方子新包装",
+      "content": "2010年代，又一次就业恐慌来了，这次是AI和机器人。科技界把基本收入重新捞出来，改叫UBI。2016年，硅谷孵化器Y Combinator开始筹划大规模实验。2019年，OpenAI创始人Sam Altman掏出6000万美元，其中1400万自掏腰包，启动OpenResearch无条件现金实验。\n\n实验设计很干脆：3000名低收入者随机分组，1000人每月领1000美元，2000人每月领50美元作对照，从2020年到2023年，连续三年。实验在伊利诺伊和得克萨斯州的19个县进行。2024年结果发布：受援者就业率低约2个百分点，每周少工作1.3小时，但他们更主动地找工作（主动求职率高出10%），更挑剔，更多人去上学（最后一年教育或培训参与率高出14个百分点），酗酒明显减少（有害饮酒下降20%），牙科使用上升10%。个人收入含转移支付后增加约1万美元，家庭收入增加约6100美元。30岁以下每周少工作1.8小时，单亲家长少2.8小时。黑人群体创业意愿高出26个百分点，但这一项是探索性分析，统计上不够坚实。\n\n最触动人的一句反馈来自一位参与者：领到钱之后，“不用对妈妈说对不起帮我交话费了。”研究者把这种改变称为“支配感”的增强。\n\n数据出来，两派各取所需。反对者说：看，就业率下降，果然养懒汉。支持者说：看，他们更主动求职，更愿意为有意义的工作等待，这是给了人挑选体面工作的权力。同一组数字，两种完全相反的故事。\n\n而这场辩论的台词，和1960年代几乎一字不差。如今，Sam Altman本人在各种场合讲，AI时代必须要有UBI。台下坐着投资人、记者和政策制定者。两百年前斯宾塞那本没人读的册子，和1971年差10票的那份法案，还放在历史的同一张桌子上，等着被重新想起。"
+    }
+  ],
+  "tips": "阿拉斯加石油分红是唯一常年运行的大规模近似UBI，但它依赖石油收入，不是全国性政策。资金来源始终是UBI的致命问题：潘恩用土地税，阿拉斯加用石油，Altman暗示AI公司利润，但至今没有一个国家找到可持续的全国性资金池。也许这才是它两百年没落地的根本原因。",
+  "image_prompts": [
+    "A classical oil portrait of Thomas Spence, a late 18th-century English radical, holding a small pamphlet titled 'The Rights of Infants', with a quill pen in hand and a dim, earnest expression.",
+    "A classical portrait of a 1970s American politician in a dark suit, standing before a Senate voting board with the number 10 highlighted in gold, symbolizing the 10-vote margin.",
+    "A classical portrait of Philippe Van Parijs, a Belgian philosopher, holding a book titled 'Basic Income', with a faint background of an Alaskan oil pipeline and a Finnish winter landscape.",
+    "A classical portrait of Sam Altman, dressed in a simple black turtleneck, holding a coin in one hand and a digital tablet in the other, with shadowy figures of Spence, Paine, and Friedman fading into the background."
+  ],
+  "metadata": {
+    "topic_id": 333,
+    "title_source": "issue",
+    "suggested_title": "给全民发钱这个想法，为什么两百年没落地",
+    "writing_style": "story",
+    "style_code": "P3",
+    "style_name": "古典肖像",
+    "slot_id": "01",
+    "generated_at": "2026-12-09T08:35:59.499093+08:00",
+    "pipeline_version": 1,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp475n1wStDe4JdDDhGEfXPEYC6V8aw1Mwk4YSQbOEEpr8T",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp475n1wStDe4JdDDhGEfXPEYC6V8aw1Mwk4YSQbOEEpr8T",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 2,
+    "published_at": "2026-12-09T08:41:14.313582+08:00"
+  }
+}

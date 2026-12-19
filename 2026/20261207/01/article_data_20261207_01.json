@@ -1,0 +1,51 @@
+{
+  "title": "几千人的小区没法事事投票：业主代表大会是解药还是坑",
+  "lead": "一个八千户的小区，换一次物业公司，理论上需要收回五千三百三十六张表决票。这个数字不是夸张的估算，是民法典第278条算出的硬门槛：专有部分面积和业主人数都达到三分之二以上参与，会议才算有效。票摞起来差不多有十一本A4纸那么厚。于是，一种缩小版的业主大会在实践中出现：几百户推一个代表，让代表去开会表决。这办法写进了多地法规，但它把投票效率提上去的同时，把什么代价转嫁给了谁？",
+  "cover_image_prompt": "Aerial view of a massive residential compound with hundreds of identical apartment buildings, seen from above, early morning light casting long shadows, showing the scale of a large Chinese housing estate.",
+  "sections": [
+    {
+      "heading": "三分之二的会，比三分之二的票更难",
+      "content": "民法典第278条给业主共同决定事项设了两道坎。第一道是会议有效门槛：面积和人数双三分之二参与。第二道才是议题通过门槛：一般事项经参与表决的业主双过半同意，重大事项需要双四分之三同意。\n\n很多人盯着通过门槛，觉得四分之三太高。但在大型小区，真正卡脖子的是第一道：怎么把人凑齐。法德东恒律师事务所做过一笔推演：一个八千户的小区，假定每户面积大致相当，要收回5336张票才能满足双三分之二。这还只是参与，不是同意。\n\n旧物权法时期，会议有效门槛是双二分之一参与，民法典把它提到了三分之二。同时，议题通过门槛反而降低了：一般事项从原来的全体业主双二分之一同意，降为参与表决的双二分之一同意，折算下来，全体业主的三分之一同意就够了。这个变化意味着，立法者想用提高参与率来补强决议的正当性，但代价是会议更难开起来。\n\n对一个几百户的小区，三分之二参与也许还能靠业委会挨家挨户敲门实现。对几千户甚至上万户的小区，这几乎是不可能完成的任务。于是，业主代表大会作为一种替代方案，从实践走进了地方立法。"
+    },
+    {
+      "heading": "三百户以上就可以推代表",
+      "content": "新乡市2026年初发布的物业管理办法第40条写得很清楚：业主人数超过三百人的，可以成立业主代表大会，履行业主大会相同的职责。代表可以按幢、单元、层推选，参加代表大会前，必须就会议内容书面征求本选区业主的意见；涉及表决的，要把业主的表决意见如实提交大会。\n\n常州2024年的指导规则更进了一步，不仅允许超三百户小区推选业主代表，还明确业主代表大会通过的决定与业主大会的决定具有同等效力，对全体业主具有约束力。同时，它加了一个对冲条款：代表在表决前须书面征求所代表业主意见，业主的赞同、反对、弃权意见必须由业主本人签字。\n\n这不是凭空设计出来的制度。北京的住宅区早在2006年前后就有探索。上地西里小区因为大型社区无法凑足法定参会人数，摸索了一年多业主代表大会模式，后来作为案例写进了《中国物业管理》杂志。深圳利用特区立法权，把全体业主双过半变通为参会业主双过半，这个思路后来被民法典吸收，成了现在的参与门槛规则。还有长城花园小区，搞了一套双轨制：简单事项全民公决，复杂事项由业主代表会议决定。\n\n从法规文本看，业主代表大会试图在直接民主和效率之间找一个折中：代表不是自由裁量的代理人，而是本选区业主意见的传声筒。但纸面上的传声筒，在实际操作中能不能原样传递，是另一个问题。"
+    },
+    {
+      "heading": "本人签字，是把效率还回去了吗",
+      "content": "代表制天然带着一个信息差：代表在开会现场听到的讨论、看到的材料、感受到的气氛，他代表的那些业主是不知道的。业主只在表决前被书面征求一次意见，而且征求意见的内容怎么写、写多详细，法规没有规定。一个修电梯的方案，可能涉及几种技术选择和不同的分摊方式，一张征求意见表能不能把这些说清楚，很可疑。\n\n常州规则要求业主本人签字，本意是防止代表擅自替业主做主。但这个要求同时把效率吃掉了一大块：代表得挨家挨户跑，解释事项、收签字，工作量并不比直接组织全体投票小多少。如果签字环节流于形式，业主看都不看就签了，那本人签字就成了一个免责仪式，没有真正对冲信息差。\n\n另一个争议点是未表决从多条款。有些小区的议事规则约定，表决票送达后不反馈的，视为同意多数票。德恒律师事务所在评述民法典第278条时明确批评，这是对业主表决权的架空。民法典把未参会业主排除出计算基数后，这类条款的合法性更加存疑。因为法律已经默认不参会就不计入基数，再强行把沉默算成同意，等于绕开了参与门槛。\n\n这些争议说明，业主代表大会在提升会议效率的同时，把风险转移到了两个地方：一是代表是否忠实传递选区意见，二是沉默业主的权利是否被虚置。"
+    },
+    {
+      "heading": "代议制的成本，谁在承担",
+      "content": "既然代表大会有这些麻烦，有没有别的路？多个城市政府出钱建了电子投票平台，免费给小区用。如果线上投票足够方便，几千人投票的成本问题会不会就消失了？理论上有可能，但现实是，电子投票解决的是投票方式的问题，解决不了参与意愿的问题。不想投票的人，把票送到手机上也还是不会点开。\n\n另一个思路是分区自治。常州规则第31条已经规定，幢、单元可以决定本区域的事务。这是比代表大会更小的自治细胞：一栋楼的电梯，由这栋楼的业主自己决定，不需要全小区表决。这个思路把决策权下放到了真正受影响的人群，减少了大规模投票的必要性。\n\n回到民法典的门槛设计。立法者把参与率提到三分之二，隐含了一个假设：业主应当积极参会，法律可以用门槛逼出参与。但业主对小区事务冷淡是普遍现象，门槛逼出来的往往不是参与，而是替代方案——比如业主代表大会，或者更极端的，干脆不开会、不决策。\n\n任何制度设计都在拿参与效率换被代表的风险。业主代表大会把这个换算题摆到了明面上。剩下的问题是：被代表的风险到底由谁承担？是那些签了字但没搞懂方案的业主，是那些连字都没签的沉默者，还是最终要为坏掉的电梯、涨价的物业费买单的住户？"
+    }
+  ],
+  "tips": "各地业主代表大会的成立率没有官方统计，地方规章普遍允许，但实际有多少小区真正运作起来，数据是空白的。另一个值得盯的指标是电子投票平台的使用率——如果未来几年线上参与率明显上升，代表大会的必要性可能会被重新评估。",
+  "image_prompts": [
+    "A close-up of a stack of voting ballots on a desk, with a calculator and a copy of the Civil Code beside it, in a dimly lit community office, the ballots casting a long shadow.",
+    "A low-angle shot looking up at a residential tower, dozens of identical balconies and windows, each representing a household, late afternoon sunlight reflecting off the glass.",
+    "A person holding a clipboard with a signature form, knocking on a door in a long corridor of an apartment building, the door slightly open, a sliver of light from inside.",
+    "A smartphone screen displaying a community voting app interface, with a finger hovering over the abstain button, the background blurred showing a living room with a window overlooking the housing estate."
+  ],
+  "metadata": {
+    "topic_id": 331,
+    "title_source": "issue",
+    "suggested_title": "几千人的小区没法事事投票：业主代表大会是解药还是坑",
+    "writing_style": "narrative",
+    "style_code": "D3",
+    "style_name": "城市切片",
+    "slot_id": "01",
+    "generated_at": "2026-12-07T05:42:01.416913+08:00",
+    "pipeline_version": 1,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp478srUUoFliqpGDvwqPfDNcVdr3az-5-Zg8rAhSkgG22C",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp478srUUoFliqpGDvwqPfDNcVdr3az-5-Zg8rAhSkgG22C",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 2,
+    "published_at": "2026-12-07T05:44:35.062940+08:00"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "title": "作业交给AI，孩子真的学得更差？两万学生的答案",
+  "lead": "一个初一男生把数学卷子摊在桌上，打开豆包，一道一道拍照。二十分钟后，作业全对。妈妈觉得不对劲，但说不清哪里不对。现在，有两万多个中国学生的数据可以帮她回答了。",
+  "cover_image_prompt": "A student at a desk with homework and a smartphone showing an AI app, a clock on the wall showing time passing, with a faint double-exposure of rising homework scores and falling exam scores in the background.",
+  "sections": [
+    {
+      "heading": "作业分涨了，考试分跌了",
+      "content": "2026年，一篇经济学论文追踪了26811名中国中学生，从他们开始用AI写作业起，盯了三十个月。研究者利用不同学校分批引入AI的时间差，比较了用AI前后的成绩变化。结果很清楚：用了AI之后，作业分平均涨了18%，完成时间少了三成。但五个月后的月考，平均跌了20%；中考和高考的跌幅更大，分别到18%和24%。完整的损失不是马上出现的，大概两年后才完全暴露出来。\n\n更细的发现是，80%的学生使用AI的方式符合作业外包的特征：完成时间异常短，作业分异常高。剩下20%的学生虽然也用AI，但完成时间和以前差不多，他们的学习损失就很小。同一批工具，两种用法，结果相反。\n\n清华大学的实验也记录了类似的轨迹。用AI学伴的学生，头几次课后测试比不用AI的对照组好。但两到三周后优势逆转，AI组反而落后了。MIT媒体实验室的研究甚至看到了大脑层面的变化：用ChatGPT写作的学生，背外侧前额叶等脑区的活动明显减弱，说明深度记忆编码被绕过去了。还有一个细节：写完几分钟后，83.3%的学生无法引述自己文章里的任何完整句子。Anthropic分析了百万条学生与AI的对话，发现近一半是直接索要答案或现成内容。"
+    },
+    {
+      "heading": "大脑绕过了一些东西",
+      "content": "这些数字背后有一条学界逐渐摸清的链条，叫认知卸载。悉尼科技大学两位研究者2026年出了一份报告，把AI对学习的影响分成两种。一种是改语法、查错别字、让AI指出论证漏洞。这类用法释放了工作记忆，让学生把精力留给更复杂的思考，属于有益卸载。另一种是直接把整道题、整篇作文丢给AI，自己只负责复制粘贴。这种用法把本该自己完成的认知劳动外包了，属于有害卸载。\n\n学习心理学里有一个老概念：建立长期知识图式需要经历「值得的困难」。你亲自算错、改错、想不通再想通的过程，正是在大脑里铺设通路。AI代写把这部分跳过去了。结果就是报告里说的绩效悖论：短期任务表现上升，长期持久学习受损。AI输出的流畅句子还会制造一种胜任幻觉，让学生以为自己懂了。这种元认知懒惰反过来又加重依赖。\n\n几项独立研究从不同角度补上了证据。Bastani等人对近千名高中生做了数学随机实验，发现AI辅助期间成绩不错，但撤走AI后，独立解题能力没有留下来。Gerlich调查了666人，AI使用频率和批判性思维得分显著负相关，统计中介分析指向认知卸载。Kolhatkar的研究估算，认知外包使独立解决问题能力下降约35%。\n\n回到MIT的脑电实验。背外侧前额叶是负责深度思考和记忆编码的关键区域。它的活动减弱，等于说大脑在处理AI生成的内容时，没有像自己构思时那样用力。83.3%的学生复述不出刚写的句子，说明那些句子根本没被大脑编码进去。"
+    },
+    {
+      "heading": "有人用AI学得更好了吗",
+      "content": "听到这里，容易觉得AI进教育是条单行道。但另一批研究给出了不同的画面。\n\n俄亥俄州立大学教务长贝拉姆孔达拿计算器打过比方：当年计算器进课堂，也有人担心学生不会算数了。结果是把基础运算交给机器，大脑腾出空间做更高阶的数学思考。哈佛大学的Kestin团队在物理课上做了一个实验：近两百名学生分成两组，一组用定制AI导师进行对话式辅导，要求AI参与对比、论证和修订，而不是直接给答案；另一组上传统讨论课。AI组测试中位数从2.75分跃到4.5分，传统组只到3.5分。关键是结构化使用：学生被明确教过，把低阶任务交给AI，自己必须做高阶分析。Hong等人在2025年对240名学生的实验也证实，这种教法能显著提升批判性思维。\n\n计算器类比听起来有道理，但细想有一个区别。计算器替代的是已经内化的程序性技能，每个人都是先学会加减乘除再用计算器。AI代写替代的往往是正在形成的理解本身。你还没学会论证，就让AI替你论证；还没建立历史事件的因果框架，就让AI替你总结。两个卸载对象在认知层级上不同，这个区别容易被忽略。\n\n这就把问题推到了更根本的地方。如果作业分和真实学习已经分道扬镳，作业本身还是不是有效的评价工具？当老师看到一份全对的作业，他收到的信号可能是「这个学生掌握了」，但实际可能是「这个学生掌握了用AI」。两万多学生的数据告诉我们，这两个信号正在分开。教育系统接下来要重新想清楚什么算作业，以及我们到底在测什么。"
+    }
+  ],
+  "tips": "世界银行提醒，数据中的留守儿童因素可能让实际影响略小于论文数字；CEPR论文也尚未完成全部同行评审。MIT的脑电实验样本只有54人，且未追踪长期影响。这些边界提醒我们，结论不宜放大。但两万多学生的答案至少指出了一个方向：当作业分和真学习开始分道扬镳，我们需要重新想清楚，自己到底在测什么。",
+  "image_prompts": [
+    "A student doing math homework with a smartphone AI app, the homework paper showing all correct answers, but a nearby exam paper with red marks and a lower score, a clock on the wall showing the passage of time.",
+    "A transparent human head with a glowing brain, one region dimming while a smartphone with AI app is active, surrounded by floating homework papers and a calendar flipping pages.",
+    "A split scene: on the left, a student copying answers from AI, looking confused later; on the right, a student discussing with AI, then confidently solving problems on a whiteboard, with a clock and calendar showing different outcomes over time."
+  ],
+  "metadata": {
+    "topic_id": 334,
+    "title_source": "issue",
+    "suggested_title": "作业交给AI，孩子真的学得更差？两万学生的答案",
+    "writing_style": "narrative",
+    "style_code": "D6",
+    "style_name": "时间流",
+    "slot_id": "01",
+    "generated_at": "2026-12-10T12:57:58.533046+08:00",
+    "pipeline_version": 1,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp47xdf774VriOOb7YBsS42W4eKxOb62fOYzcN6iryJRRVV",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp47xdf774VriOOb7YBsS42W4eKxOb62fOYzcN6iryJRRVV",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 2,
+    "published_at": "2026-12-10T13:00:58.686595+08:00"
+  }
+}
