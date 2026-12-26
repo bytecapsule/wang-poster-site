@@ -1,0 +1,32 @@
+{
+  "mode": "agent",
+  "title": "烧光上百亿美元，欧洲电池之光是怎么作死的",
+  "digest": "五年前它被称作欧洲的宁德时代，五年后它烧光上百亿美元，留下八十多亿债务破产。杀死它的不是技术。",
+  "lead": "2024 年深秋，北极圈以南的小城谢莱夫特奥，北伏工厂里一台极片涂布机又停了。操作工人蹲在设备旁，打开平板，连上一个中国无锡的视频通话。设备上的说明书是中文的，没人读得懂；供应商不在线，整条产线就只能等着。一位前工人后来对当地媒体 Norran 回忆：「机器一坏，就得找中国人。他们不在，我们就干瞪眼等着。」 这台读不懂说明书的工厂，手里攥着自称价值 550 亿美元的订单，账上曾流过上百亿美元的融资，口号是「让石油成为历史」。2025 年 3 月 12 日，它的母公司北伏向瑞典法院申请破产，留下超过 80 亿美元的债务，成了瑞典史上最大的公司破产案之一。 欧洲的电池之光，是怎么把自己作死的？",
+  "cover_image_prompt": "A vast white battery gigafactory glowing at the edge of a small Arctic Swedish town, northern lights over snowy pine forest, a lone worker with a toolbox walking toward the gate at dusk",
+  "sources": "- Northvolt 官网《Northvolt files for bankruptcy in Sweden》，2025-03-12，https://northvolt.com/articles/northvolt-files-for-bankruptcy-in-sweden/\n- The Guardian《EV battery startup Northvolt files for bankruptcy in Sweden》，2025-03-12，https://www.theguardian.com/business/2025/mar/12/ev-battery-startup-northvolt-files-for-bankruptcy-in-sweden\n- Financial Times《Northvolt files for bankruptcy in Sweden》，2025-03-12，https://www.ft.com/content/21dbc9fa-2503-4a1d-a14c-7ac2b6f44303\n- Reuters：大众持股 21%、高盛持股 19%、累计融资超 130 亿美元，2024-11-21\n- Electrek《BMW cancels $2 billion battery cell order from Northvolt》，2024-06-20，https://electrek.co/2024/06/20/bmw-cancels-2-billion-battery-cell-order-from-northvolt/\n- heise online《BMW withdraws billion-euro order from Northvolt》，2024-06-20，https://www.heise.de/en/news/Too-many-rejects-BMW-withdraws-billion-euro-order-from-Northvolt-9772075.html\n- 德国之声 DW 中文《欧洲电池一哥 Northvolt 破产 制衡中国电池巨头梦碎》，2025-03-12\n- 每日经济新闻：大众先后投资约 14 亿欧元、北伏在美申请 Chapter 11 时账上现金约 3000 万美元，2025-03-13\n- 英国《金融时报》《欧洲电池冠军企业是如何陷入危机的》（现任及前任员工访谈），2024-10-17\n- Norran（谢莱夫特奥当地媒体）：无锡设备、中文说明书、车间问题被压下等调查报道\n- Cambridge 期刊《The Problem of Speed and Scale in Green Transitions》，2026：行业爬坡报废率、正极材料自产失败、管理层八年未变",
+  "metadata": {
+    "pipeline_mode": "agent",
+    "pipeline_version": 2,
+    "topic_id": 345,
+    "title_source": "issue",
+    "suggested_title": "烧光上百亿美元，欧洲电池之光是怎么作死的",
+    "writing_style": "story",
+    "style_code": "S4",
+    "style_name": "复古旅行海报",
+    "slot_id": "01",
+    "generated_at": "2026-12-20T02:11:05.978866+08:00",
+    "agent_model": "deepseek-ai/DeepSeek-V4-Pro",
+    "agent_seconds": 463.2,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp479l7feEZL03VJLXPJZhVnTTIG8vwFSQXxJ1HDv7Hfw7J",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp479l7feEZL03VJLXPJZhVnTTIG8vwFSQXxJ1HDv7Hfw7J",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 3,
+    "published_at": "2026-12-20T02:19:02.085508+08:00"
+  }
+}

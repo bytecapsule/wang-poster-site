@@ -1,0 +1,83 @@
+{
+  "mode": "agent",
+  "title": "从水井到泡沫：新井一二三的东京与我这一代",
+  "digest": "一个1962年出生的东京女孩，记下自家从水井、发令枪到泡沫散场的三十年：繁荣怎么来，又怎么散。",
+  "lead": "1962 年 1 月，东京涩谷区红十字产院，一个女婴出生。她奶奶很不高兴：自己的九个孩子都生在寿司店后面、纸门隔出的房里，为什么要花那么多钱去医院？可老太太拦不住潮流。全日本的新生儿，1955 年只有 18% 在产院出生，十年后是 84%，分水岭恰在她出生前后。这个叫新井一二三的女孩，正踩在一个国家换轨的时刻。 三十年后，她用中文写下《我这一代东京人》。讲日本战后的人爱画一条 GDP 曲线，从 1955 年斜着爬到 1973 年，1974 年拐一个弯，之后接一条长长的平线。那条线上没有水井，没有发令枪，也没有咖喱汁。这三十年的日子到底怎么过的，得由她这样的普通人来讲。",
+  "cover_image_prompt": "An old stone water well with a wooden bucket in a narrow Tokyo alley in the 1960s, a black-and-white television glowing through the open window of a nearby house, a child's toy starter pistol lying on the tatami floor.",
+  "sources": "- 新井一二三《我这一代东京人》散文集，上海译文出版社，2011 年，ISBN 9787532753253\n- 新井一二三《我这一代东京人》长文：《万象》2006 年 4 月刊载；独立中文笔会、百度百科条目有全文转载\n- 百度百科「我这一代东京人」：https://baike.baidu.com/item/我这一代东京人/2197665\n- 维基百科「東大安田講堂事件」（1969 年 1 月，警视厅出动约 8500 名机动队解除封锁）：https://ja.wikipedia.org/wiki/東大安田講堂事件",
+  "metadata": {
+    "pipeline_mode": "agent",
+    "pipeline_version": 2,
+    "topic_id": 350,
+    "title_source": "issue",
+    "suggested_title": "从水井到泡沫：新井一二三的东京与我这一代",
+    "writing_style": "story",
+    "style_code": "P3",
+    "style_name": "古典肖像",
+    "image_styles": [
+      "Q3"
+    ],
+    "image_style_source": "agent",
+    "figures": [
+      {
+        "file": "image_20261223_01_01.jpg",
+        "kind": "img",
+        "style": "Q3",
+        "style_source": "placeholder",
+        "prompt": "A 1960s Tokyo family home where old and new coexist: in the narrow courtyard, a stone water well with a wooden bucket and a round wooden bathing tub, a mosquito incense coil and a wind chime under the eaves; through the open window, a family kneels on tatami inside watching a brand-new black-and-white television; a child's toy starter pistol lies on the floor near the doorway."
+      },
+      {
+        "file": "image_20261223_01_02.jpg",
+        "kind": "img",
+        "style": "Q3",
+        "style_source": "placeholder",
+        "prompt": "A modest Tokyo family at dinner in the early 1970s: the grandmother lifts a ladle of thin, almost colorless curry from the pot and holds it to the light with a worried look; a teenage girl and her brother sit at the low table with bowls of rice before them; the room is dim, a small printing press visible through the sliding door of the room turned office."
+      },
+      {
+        "file": "image_20261223_01_03.jpg",
+        "kind": "img",
+        "style": "Q3",
+        "style_source": "placeholder",
+        "prompt": "A fifteen-year-old girl in a school uniform stands in a classmate's spacious living room, looking up at floor-to-ceiling bookshelves filled with books, a grand piano by the window; she clutches her school bag, small and quiet in the room; through the window, the school grounds where some students ride horses."
+      },
+      {
+        "file": "image_20261223_01_04.jpg",
+        "kind": "chart",
+        "spec": {
+          "type": "bar",
+          "title": "日元兑美元汇率：广场协议前后",
+          "labels": [
+            "1985 广场协议前",
+            "广场协议后"
+          ],
+          "values": [
+            240,
+            120
+          ],
+          "unit": "日元/美元",
+          "source": "新井一二三《我这一代东京人》转引通行数据（日本银行历史汇率口径）",
+          "caption": "日元从 240 一路升到 120，日本人的海外购买力翻倍"
+        },
+        "title": "日元兑美元汇率：广场协议前后",
+        "source": "新井一二三《我这一代东京人》转引通行数据（日本银行历史汇率口径）",
+        "caption": "图：日元从 240 一路升到 120，日本人的海外购买力翻倍（数据来源：新井一二三《我这一代东京人》转引通行数据（日本银行历史汇率口径））"
+      }
+    ],
+    "slot_id": "01",
+    "generated_at": "2026-12-23T04:18:00.790493+08:00",
+    "agent_model": "deepseek-ai/DeepSeek-V4-Pro",
+    "agent_seconds": 444.0,
+    "illustration_seconds": 159.5,
+    "illustration_fallback": false,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp4726TMYtE8R51HyQB865AUiAejHexN7h_gbbmAChOeU-K",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp4726TMYtE8R51HyQB865AUiAejHexN7h_gbbmAChOeU-K",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 4,
+    "published_at": "2026-12-23T04:28:18.540115+08:00"
+  }
+}

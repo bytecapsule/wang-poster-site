@@ -1,0 +1,150 @@
+{
+  "mode": "agent",
+  "title": "AI 会让人类变成奴隶吗：这套预言说了三十年",
+  "digest": "一个写了三十年的剧本：AI 会让权力财富集中到极少数人手里，多数人变成多余的人。它说中了什么，又断在哪一步？",
+  "lead": "2026 年 12 月，77 岁的何新在微博上发了一段话，标题叫《痴人说梦：超越AI的预言》。他写：AI 终将掌控人类，而超级垄断资本金权牢牢掌控着 AI；金权资本会借 AI 控制人口，建立贱民种姓奴隶制度与隔离性电诈庄园；世界将礼崩乐坏三五十年，进入大“春秋时代”。“然后是，没有然后，只有AI。” “痴人说梦”这四个字，是他自己写进标题的。围观者当它是晚年呓语。不过把日历往前翻 29 年，1997 年两位英国作者在《主权个人》里写下过同一个剧本的温和版。这段一百多个字的微博，把过去三十年里被反复书写的一套预言，压缩到了最短。",
+  "cover_image_prompt": "An elderly scholar at a wooden desk in a dim study holds a glowing tablet; the screen's pale light falls on a stack of old books, while outside the window rows of data-center buildings stretch to a dark horizon.",
+  "sources": "- 何新《痴人说梦：超越AI的预言》，微博，2026-12（新浪转载）：https://www.sina.cn/weibo/detail/5377864522269562.html\n- 何新《为何我对未来如此悲观》，红歌会网，2020-12：https://www.szhgh.com/Article/opinion/xuezhe/2020-12-03/254686.html\n- 何新《阴谋论偶感：电诈体制是现代版的新奴隶制度》，昆仑策网，2025-01：https://www.kunlunce.com/ssjj/guojipinglun/2025-01-11/184141.html\n- 国际特赦组织《我是别人的财产》，2025-06-26（柬埔寨诈骗园区调查）\n- Time《A Perfect Storm: How AI Is Transforming the Global Scam Industry》，2026-04-07：https://time.com/article/2026/04/07/-a-perfect-storm-how-ai-is-transforming-the-global-scam-industry/\n- William Rees-Mogg & James Dale Davidson《The Sovereign Individual》，1997：https://en.wikipedia.org/wiki/The_Sovereign_Individual\n- Zygmunt Bauman《Wasted Lives》，2003\n- Shoshana Zuboff《The Age of Surveillance Capitalism》，2019\n- Yanis Varoufakis《Technofeudalism: What Killed Capitalism》，2023\n- Yanis Varoufakis《Can we escape AI slavery? Only the Left can tame big tech》，2026-02-12：https://www.yanisvaroufakis.eu/2026/02/12/can-we-escape-ai-slavery-only-the-left-can-tame-big-tech-2/\n- Aaron Bastani《Fully Automated Luxury Communism》，2019\n- Daron Acemoglu & Simon Johnson《Power and Progress》，2023\n- AI 2027 情景推演：https://ai-2027.com/\n- AI 2040: Plan A：https://ai-2040.com/\n- The Third Risk：https://thirdrisk.org/\n- 国际货币基金组织 IMF Blog，2024-01-14：https://www.imf.org/en/blogs/articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity\n- 国际能源署 IEA《Energy and AI》，2025-04-10：https://www.iea.org/reports/energy-and-ai\n- Epoch AI《Training compute of frontier AI models grows by 4-5x per year》，2024-05-28：https://epoch.ai/publications/training-compute-of-frontier-ai-models-grows-by-4-5x-per-year\n- Reuters《Nvidia hits $5 trillion valuation as AI boom powers meteoric rise》，2025-10-29：https://www.reuters.com/business/nvidia-poised-record-5-trillion-market-valuation-2025-10-29/\n- Fortune《Goldman Sachs: 208,000 layoffs blamed on AI》，2026-12-04：https://fortune.com/2026/12/04/goldman-sachs-ai-layoffs-data-center-construction-jobs-adoption-tracker/\n- 麦肯锡《The State of AI》，2025-03-12：https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-how-organizations-are-rewiring-to-capture-value\n- 国务院《关于深入实施“人工智能+”行动的意见》（国发〔2025〕11号），2025-08-26：https://www.gov.cn/zhengce/zhengceku/202508/content_7037862.htm",
+  "metadata": {
+    "pipeline_mode": "agent",
+    "pipeline_version": 2,
+    "topic_id": 353,
+    "title_source": "issue",
+    "suggested_title": "AI 会让人类变成奴隶吗：这套预言说了三十年",
+    "writing_style": "narrative",
+    "style_code": "Q0",
+    "style_name": "治愈水彩",
+    "image_styles": [
+      "Q0"
+    ],
+    "image_style_source": "rotation",
+    "figures": [
+      {
+        "file": "image_20261226_01_01.jpg",
+        "kind": "flow",
+        "spec": {
+          "direction": "LR",
+          "title": "AI 2027 的分岔",
+          "nodes": [
+            {
+              "id": "a",
+              "label": "加速回环"
+            },
+            {
+              "id": "b",
+              "label": "放慢"
+            },
+            {
+              "id": "c",
+              "label": "竞赛"
+            },
+            {
+              "id": "d",
+              "label": "可治理的超级智能"
+            },
+            {
+              "id": "e",
+              "label": "失控或权力集中"
+            }
+          ],
+          "edges": [
+            [
+              "a",
+              "b"
+            ],
+            [
+              "a",
+              "c"
+            ],
+            [
+              "b",
+              "d"
+            ],
+            [
+              "c",
+              "e"
+            ]
+          ],
+          "caption": "《AI 2027》推演的两条岔路：放慢，或竞赛（一份情景推演，不是预言）"
+        },
+        "caption": "图：《AI 2027》推演的两条岔路：放慢，或竞赛（一份情景推演，不是预言）"
+      },
+      {
+        "file": "image_20261226_01_02.jpg",
+        "kind": "chart",
+        "spec": {
+          "type": "bar",
+          "title": "全球数据中心用电量（TWh）",
+          "labels": [
+            "2024",
+            "2030 预测"
+          ],
+          "values": [
+            415,
+            945
+          ],
+          "unit": "TWh",
+          "source": "IEA，《Energy and AI》，2025-04-10",
+          "caption": "全球数据中心用电量预计六年翻一番，2030 年相当于今天日本全国一年的用电"
+        },
+        "title": "全球数据中心用电量（TWh）",
+        "source": "IEA，《Energy and AI》，2025-04-10",
+        "caption": "图：全球数据中心用电量预计六年翻一番，2030 年相当于今天日本全国一年的用电（数据来源：IEA，《Energy and AI》，2025-04-10）"
+      },
+      {
+        "file": "image_20261226_01_03.jpg",
+        "kind": "chart",
+        "spec": {
+          "type": "bar",
+          "title": "AI 将影响的工作比例",
+          "labels": [
+            "全球",
+            "发达经济体"
+          ],
+          "values": [
+            40,
+            60
+          ],
+          "unit": "%",
+          "source": "IMF，2024-01-14",
+          "caption": "IMF 估算：AI 将影响全球约四成、发达经济体约六成的岗位"
+        },
+        "title": "AI 将影响的工作比例",
+        "source": "IMF，2024-01-14",
+        "caption": "图：IMF 估算：AI 将影响全球约四成、发达经济体约六成的岗位（数据来源：IMF，2024-01-14）"
+      },
+      {
+        "file": "image_20261226_01_04.jpg",
+        "kind": "img",
+        "style": "Q0",
+        "style_source": "rotation",
+        "prompt": "On a broad grassland at dusk, a tall chain-link fence separates a flock of grazing white sheep from a cluster of glowing data-center buildings; the sheep look through the fence toward the lights."
+      },
+      {
+        "file": "image_20261226_01_05.jpg",
+        "kind": "photo",
+        "url": "https://github.com/user-attachments/assets/4d9b5f1a-49bf-4029-9b60-518a12593633",
+        "path": null,
+        "caption": "图：何新微博截图：《痴人说梦：超越AI的预言》（图源：用户提供（微博截图，原帖见新浪转载 sina.cn））",
+        "credit": "用户提供（微博截图，原帖见新浪转载 sina.cn）",
+        "license": "用户授权使用（线索素材，版权归原作者）"
+      }
+    ],
+    "slot_id": "01",
+    "generated_at": "2026-12-26T03:40:30.794892+08:00",
+    "agent_model": "deepseek-ai/DeepSeek-V4-Pro",
+    "agent_seconds": 445.8,
+    "illustration_seconds": 283.6,
+    "illustration_fallback": false,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp47xS8tFOdezRlijiHYsyXDxRkyHSJG0SERFNmTvqit-IZ",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp47xS8tFOdezRlijiHYsyXDxRkyHSJG0SERFNmTvqit-IZ",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 4,
+    "published_at": "2026-12-26T03:52:56.926092+08:00"
+  }
+}

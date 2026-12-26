@@ -1,0 +1,144 @@
+{
+  "figures": [
+    {
+      "file": "image_20261221_01_01.jpg",
+      "kind": "flow",
+      "spec": {
+        "direction": "TB",
+        "title": "平成景气的传导链",
+        "nodes": [
+          {
+            "id": "plaza",
+            "label": "广场协议"
+          },
+          {
+            "id": "yen",
+            "label": "日元急升"
+          },
+          {
+            "id": "rate",
+            "label": "降息到 2.5%"
+          },
+          {
+            "id": "cash",
+            "label": "资金过剩"
+          },
+          {
+            "id": "asset",
+            "label": "股市与地价齐涨"
+          },
+          {
+            "id": "brake",
+            "label": "総量規制＋加息"
+          },
+          {
+            "id": "burst",
+            "label": "泡沫破裂"
+          },
+          {
+            "id": "drag",
+            "label": "坏账·通缩·三十年"
+          }
+        ],
+        "edges": [
+          [
+            "plaza",
+            "yen",
+            "美元对日元贬值"
+          ],
+          [
+            "yen",
+            "rate",
+            "出口受挫"
+          ],
+          [
+            "rate",
+            "cash",
+            "钱没有去处"
+          ],
+          [
+            "cash",
+            "asset",
+            "钱涌进股票和土地"
+          ],
+          [
+            "asset",
+            "brake"
+          ],
+          [
+            "brake",
+            "burst",
+            "最高点刹车"
+          ],
+          [
+            "burst",
+            "drag"
+          ]
+        ],
+        "caption": "1985 年广场协议到 1991 年泡沫破裂：每一环在当时都有道理，合起来是三十年的账单"
+      },
+      "caption": "图：1985 年广场协议到 1991 年泡沫破裂：每一环在当时都有道理，合起来是三十年的账单"
+    },
+    {
+      "file": "image_20261221_01_02.jpg",
+      "kind": "chart",
+      "spec": {
+        "type": "bar",
+        "title": "日本银行公定歩合",
+        "labels": [
+          "1985年",
+          "1987年2月",
+          "1989年12月",
+          "1990年3月",
+          "1990年8月"
+        ],
+        "values": [
+          5.0,
+          2.5,
+          4.25,
+          5.25,
+          6.0
+        ],
+        "unit": "%",
+        "source": "日本银行《基準割引率および基準貸付利率（旧公定歩合）》",
+        "caption": "降到 2.5% 后按兵不动两年多，三重野康上任后连续加息到 6.0%"
+      },
+      "title": "日本银行公定歩合",
+      "source": "日本银行《基準割引率および基準貸付利率（旧公定歩合）》",
+      "caption": "图：降到 2.5% 后按兵不动两年多，三重野康上任后连续加息到 6.0%（数据来源：日本银行《基準割引率および基準貸付利率（旧公定歩合）》）"
+    },
+    {
+      "file": "image_20261221_01_03.jpg",
+      "kind": "chart",
+      "spec": {
+        "type": "line",
+        "title": "日经 225：34 年才回到起点",
+        "labels": [
+          "1989-12",
+          "1992-08",
+          "2003-04",
+          "2024-02"
+        ],
+        "values": [
+          38915.87,
+          14309,
+          7607.88,
+          39098.68
+        ],
+        "unit": "点",
+        "source": "Nikkei / AP News / Wikipedia《Japanese asset price bubble》",
+        "caption": "从 1989 年峰顶到 2003 年谷底，再到 2024 年才收复"
+      },
+      "title": "日经 225：34 年才回到起点",
+      "source": "Nikkei / AP News / Wikipedia《Japanese asset price bubble》",
+      "caption": "图：从 1989 年峰顶到 2003 年谷底，再到 2024 年才收复（数据来源：Nikkei / AP News / Wikipedia《Japanese asset price bubble》）"
+    },
+    {
+      "file": "image_20261221_01_04.jpg",
+      "kind": "img",
+      "style": "Q2",
+      "style_source": "rotation",
+      "prompt": "A rusted \"売地\" (land for sale) sign post standing in waist-high overgrown weeds on the outskirts of Tokyo, far behind it a row of new apartment towers under a pale overcast sky, wide empty lot in the foreground"
+    }
+  ]
+}

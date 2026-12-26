@@ -1,0 +1,115 @@
+{
+  "figures": [
+    {
+      "file": "image_20261222_01_01.jpg",
+      "kind": "chart",
+      "spec": {
+        "type": "bar",
+        "title": "勃列日涅夫时代：增速下滑，卖油占比涨",
+        "labels": [
+          "国民收入年均增速（1971-75）",
+          "国民收入年均增速（1981-82）",
+          "原料能源占出口比重（1970）",
+          "原料能源占出口比重（1985）"
+        ],
+        "values": [
+          5.7,
+          2.4,
+          15,
+          53
+        ],
+        "unit": "%",
+        "source": "陆南泉《走近衰亡》、学者左凤荣对勃列日涅夫时期经济的研究（转引自线索 issue #349）",
+        "caption": "增速腰斩的同时出口结构翻盘，石油美元在给体制续命"
+      },
+      "title": "勃列日涅夫时代：增速下滑，卖油占比涨",
+      "source": "陆南泉《走近衰亡》、学者左凤荣对勃列日涅夫时期经济的研究（转引自线索 issue #349）",
+      "caption": "图：增速腰斩的同时出口结构翻盘，石油美元在给体制续命（数据来源：陆南泉《走近衰亡》、学者左凤荣对勃列日涅夫时期经济的研究（转引自线索 issue #349））"
+    },
+    {
+      "file": "image_20261222_01_02.jpg",
+      "kind": "img",
+      "style": "Q3",
+      "style_source": "rotation",
+      "prompt": "A row of elderly Soviet officials in dark suits with glittering medals on their chests sit comfortably inside an old-fashioned stationary train carriage, the curtains drawn, all staring blankly ahead while the world outside the window rushes past in a blur; one of them calmly holds a glass of tea in a metal holder"
+    },
+    {
+      "file": "image_20261222_01_03.jpg",
+      "kind": "photo",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/BMD-1_in_Afghanistan.jpg",
+      "path": null,
+      "caption": "图：1986年，苏军士兵乘 BMD 空降战车行进在阿富汗——1979年四个人拍板发动的这场战争，一直打到勃列日涅夫死后第七年（图源：美国国防部档案照片（DD-ST-86-06667）/ Wikimedia Commons）",
+      "credit": "美国国防部档案照片（DD-ST-86-06667）/ Wikimedia Commons",
+      "license": "public domain"
+    },
+    {
+      "file": "image_20261222_01_04.jpg",
+      "kind": "flow",
+      "spec": {
+        "direction": "TB",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "取消干部轮换\n「我保你的位置」"
+          },
+          {
+            "id": "b",
+            "label": "干部终身制\n老人政治"
+          },
+          {
+            "id": "c",
+            "label": "特权阶层\n只反对变化"
+          },
+          {
+            "id": "d",
+            "label": "改革窗口被耗光\n增速 5.7% → 2.4%"
+          },
+          {
+            "id": "e",
+            "label": "石油美元\n给体制打吊针"
+          },
+          {
+            "id": "f",
+            "label": "停滞时代\n1964-1982"
+          },
+          {
+            "id": "g",
+            "label": "苏联解体 1991"
+          }
+        ],
+        "edges": [
+          [
+            "a",
+            "b",
+            "互相保位置"
+          ],
+          [
+            "b",
+            "c"
+          ],
+          [
+            "c",
+            "d",
+            "抵制改革"
+          ],
+          [
+            "d",
+            "f"
+          ],
+          [
+            "e",
+            "f",
+            "续命"
+          ],
+          [
+            "f",
+            "g",
+            "账单留身后"
+          ]
+        ],
+        "title": "从稳到死：停滞时代是怎么做成的"
+      },
+      "caption": "图：勃列日涅夫的18年：把稳定做成体制，把改革窗口耗光，把账单留给身后"
+    }
+  ]
+}

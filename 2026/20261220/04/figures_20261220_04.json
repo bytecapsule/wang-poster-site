@@ -1,0 +1,102 @@
+{
+  "figures": [
+    {
+      "file": "image_20261220_04_01.jpg",
+      "kind": "photo",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Yuri_Andropov.jpg",
+      "caption": "图：苏共中央总书记尤里·安德罗波夫的官方肖像（图源：Wikimedia Commons / 公有领域）",
+      "credit": "Wikimedia Commons / 公有领域",
+      "license": "public domain"
+    },
+    {
+      "file": "image_20261220_04_02.jpg",
+      "kind": "chart",
+      "spec": {
+        "type": "bar",
+        "title": "安德罗波夫执政期间的人事撤换",
+        "labels": [
+          "联盟部长",
+          "州委第一书记",
+          "中央一级人事变动"
+        ],
+        "values": [
+          18,
+          37,
+          90
+        ],
+        "unit": "人",
+        "source": "维基百科《尤里·安德罗波夫》，2026",
+        "caption": "从工人纪律到中央干部，整顿伴随大规模撤换"
+      },
+      "title": "安德罗波夫执政期间的人事撤换",
+      "source": "维基百科《尤里·安德罗波夫》，2026",
+      "caption": "图：从工人纪律到中央干部，整顿伴随大规模撤换（数据来源：维基百科《尤里·安德罗波夫》，2026）"
+    },
+    {
+      "file": "image_20261220_04_03.jpg",
+      "kind": "img",
+      "style": "Q3",
+      "style_source": "placeholder",
+      "prompt": "Winter Moscow, the entrance of a large Soviet department store, two plainclothes inspectors in long coats checking a male shopper's work badge while he stands holding shopping bags, a short line of bundled-up shoppers in winter coats waiting and watching, light snow on the pavement, overcast winter sky"
+    },
+    {
+      "file": "image_20261220_04_04.jpg",
+      "kind": "flow",
+      "spec": {
+        "direction": "LR",
+        "nodes": [
+          {
+            "id": "b",
+            "label": "勃列日涅夫\n1982年11月病逝"
+          },
+          {
+            "id": "a",
+            "label": "安德罗波夫\n执政15个月"
+          },
+          {
+            "id": "c",
+            "label": "契尔年科\n执政13个月"
+          },
+          {
+            "id": "g",
+            "label": "戈尔巴乔夫\n1985年3月接任\n6年后苏联解体"
+          },
+          {
+            "id": "r",
+            "label": "经济改革纲领\n1983年委托起草"
+          }
+        ],
+        "edges": [
+          [
+            "b",
+            "a",
+            "1982.11"
+          ],
+          [
+            "a",
+            "c",
+            "1984.2"
+          ],
+          [
+            "c",
+            "g",
+            "1985.3"
+          ],
+          [
+            "a",
+            "r",
+            "委托起草"
+          ],
+          [
+            "r",
+            "g",
+            "成为加速战略原型"
+          ]
+        ],
+        "title": "1982—1991：克里姆林宫的权力交接",
+        "caption": "安德罗波夫留下的改革纲领，成为戈尔巴乔夫加速战略的原型"
+      },
+      "caption": "图：安德罗波夫留下的改革纲领，成为戈尔巴乔夫加速战略的原型"
+    }
+  ]
+}

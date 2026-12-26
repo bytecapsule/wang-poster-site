@@ -1,0 +1,108 @@
+{
+  "figures": [
+    {
+      "file": "image_20261225_01_01.jpg",
+      "kind": "img",
+      "style": "D1",
+      "style_source": "rotation",
+      "prompt": "A dim provincial military enlistment office in a Russian village in late autumn: a gaunt middle-aged man with a tired face sits at a wooden desk signing a contract, a stern middle-aged woman clerk in a dark blouse and cardigan watches him from behind her side of the desk, an open registration ledger with handwritten names lies between them, pale daylight from a narrow frosted window, sparse shabby room, no one else present"
+    },
+    {
+      "file": "image_20261225_01_02.jpg",
+      "kind": "flow",
+      "spec": {
+        "direction": "LR",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "登记结婚"
+          },
+          {
+            "id": "b",
+            "label": "签国防部合同"
+          },
+          {
+            "id": "c",
+            "label": "被送往前线"
+          },
+          {
+            "id": "d",
+            "label": "阵亡"
+          },
+          {
+            "id": "e",
+            "label": "配偶成为第一顺序遗属"
+          },
+          {
+            "id": "f",
+            "label": "申领抚恤金"
+          },
+          {
+            "id": "g",
+            "label": "款项到账户"
+          }
+        ],
+        "edges": [
+          [
+            "a",
+            "b",
+            "仅隔一天"
+          ],
+          [
+            "b",
+            "c"
+          ],
+          [
+            "c",
+            "d",
+            "五个月后"
+          ],
+          [
+            "d",
+            "e"
+          ],
+          [
+            "e",
+            "f"
+          ],
+          [
+            "f",
+            "g"
+          ]
+        ],
+        "title": "从登记结婚到抚恤金到账",
+        "caption": "汉多日科案：婚礼与合同只隔一天，之后从阵亡到领款环环相扣"
+      },
+      "caption": "图：汉多日科案：婚礼与合同只隔一天，之后从阵亡到领款环环相扣"
+    },
+    {
+      "file": "image_20261225_01_03.jpg",
+      "kind": "chart",
+      "spec": {
+        "type": "bar",
+        "title": "图瓦与布里亚特的银行存款增幅",
+        "labels": [
+          "图瓦",
+          "布里亚特"
+        ],
+        "values": [
+          151,
+          81
+        ],
+        "unit": "%",
+        "source": "WSJ / Fortune，2024-11",
+        "caption": "自2022年1月以来，两地银行存款增幅"
+      },
+      "title": "图瓦与布里亚特的银行存款增幅",
+      "source": "WSJ / Fortune，2024-11",
+      "caption": "图：自2022年1月以来，两地银行存款增幅（数据来源：WSJ / Fortune，2024-11）"
+    },
+    {
+      "file": "image_20261225_01_04.jpg",
+      "kind": "img",
+      "style": "D1",
+      "style_source": "rotation",
+      "prompt": "A snow-covered rural cemetery at the edge of a village in the Bryansk region: two very different gravestones stand side by side on the same grave, one a polished dark granite stone, the other a smaller rough concrete slab, fresh snow lying on top of each stone halfway covering the engraved names, a small old wooden Orthodox church with a green onion dome behind a low fence in the background, flat overcast winter light, empty white fields stretching to the horizon"
+    }
+  ]
+}

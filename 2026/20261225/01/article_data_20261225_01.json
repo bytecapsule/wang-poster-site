@@ -1,0 +1,144 @@
+{
+  "mode": "agent",
+  "title": "结婚和签合同只隔一天，然后他阵亡了",
+  "digest": "布良斯克一名男子结婚次日签下国防部合同，半年后阵亡。法院判婚姻无效，检方说这是为抚恤金而结的婚",
+  "lead": "2023年10月，布良斯克州偏远村庄红山村，40岁的谢尔盖·汉多日科结了婚。新娘叶莲娜·索科洛娃37岁，在邻村的区征兵办工作，负责兵员登记。第二天，汉多日科在国防部的合同上签下名字。五个月后，他阵亡在克列缅纳亚。又过了一年半，法院宣布这段婚姻无效。检方的说法是：这桩婚姻，是为抚恤金而结的。这中间有多少步是自愿的，有多少步是被安排的，后来成了官司的题眼。",
+  "cover_image_prompt": "A snow-covered cemetery in the village of Krasnaya Gora, Bryansk region, two different gravestones standing on the same soldier's grave, a small wooden Orthodox church in the background, flat winter light",
+  "sources": "- 自由欧洲电台西伯利亚现实《“СВО”时代的黑寡妇》，2025-08-19\n- WSJ, Georgi Kantchev & Matthew Luxmoore, Russia's War in Ukraine Is Powered by 'Deathonomics', 2024-11-13: https://www.wsj.com/world/russia/russia-ukraine-war-military-death-pay-6cfe936e\n- Fortune, Russia economy: men may be worth more dead than alive, 2024-11-16: https://fortune.com/2024/11/16/russia-economy-military-death-payouts-vs-civilian-earnings-ukraine-war/\n- BBC World Service, Assignment: Russia's new war elite, 2025-03-04: https://www.bbc.co.uk/programmes/p0ktphx2\n- CNN, Russia's 'black widows' marry army recruits who never come back, 2026-08-05: https://www.cnn.com/2026/08/05/europe/russia-black-widows-marrying-army-recruits-intl-cmd\n- BBC俄语部《五十万人阵亡：罗斯塔特泄露文件透露的俄罗斯在乌克兰的损失》，2026-11-23: https://www.bbc.com/russian/articles/cm20qnwdlr6do\n- The Moscow Times, Russian Regions Slash Benefits for War Veterans and Families of Fallen Soldiers, 2026-12-18\n- Meduza 播客《Что случилось》，2026-03-14",
+  "metadata": {
+    "pipeline_mode": "agent",
+    "pipeline_version": 2,
+    "topic_id": 352,
+    "title_source": "issue",
+    "suggested_title": "结婚和签合同只隔一天，然后他阵亡了",
+    "writing_style": "story",
+    "style_code": "D1",
+    "style_name": "复古文物",
+    "image_styles": [
+      "D1"
+    ],
+    "image_style_source": "rotation",
+    "figures": [
+      {
+        "file": "image_20261225_01_01.jpg",
+        "kind": "img",
+        "style": "D1",
+        "style_source": "rotation",
+        "prompt": "A dim provincial military enlistment office in a Russian village in late autumn: a gaunt middle-aged man with a tired face sits at a wooden desk signing a contract, a stern middle-aged woman clerk in a dark blouse and cardigan watches him from behind her side of the desk, an open registration ledger with handwritten names lies between them, pale daylight from a narrow frosted window, sparse shabby room, no one else present"
+      },
+      {
+        "file": "image_20261225_01_02.jpg",
+        "kind": "flow",
+        "spec": {
+          "direction": "LR",
+          "nodes": [
+            {
+              "id": "a",
+              "label": "登记结婚"
+            },
+            {
+              "id": "b",
+              "label": "签国防部合同"
+            },
+            {
+              "id": "c",
+              "label": "被送往前线"
+            },
+            {
+              "id": "d",
+              "label": "阵亡"
+            },
+            {
+              "id": "e",
+              "label": "配偶成为第一顺序遗属"
+            },
+            {
+              "id": "f",
+              "label": "申领抚恤金"
+            },
+            {
+              "id": "g",
+              "label": "款项到账户"
+            }
+          ],
+          "edges": [
+            [
+              "a",
+              "b",
+              "仅隔一天"
+            ],
+            [
+              "b",
+              "c"
+            ],
+            [
+              "c",
+              "d",
+              "五个月后"
+            ],
+            [
+              "d",
+              "e"
+            ],
+            [
+              "e",
+              "f"
+            ],
+            [
+              "f",
+              "g"
+            ]
+          ],
+          "title": "从登记结婚到抚恤金到账",
+          "caption": "汉多日科案：婚礼与合同只隔一天，之后从阵亡到领款环环相扣"
+        },
+        "caption": "图：汉多日科案：婚礼与合同只隔一天，之后从阵亡到领款环环相扣"
+      },
+      {
+        "file": "image_20261225_01_03.jpg",
+        "kind": "chart",
+        "spec": {
+          "type": "bar",
+          "title": "图瓦与布里亚特的银行存款增幅",
+          "labels": [
+            "图瓦",
+            "布里亚特"
+          ],
+          "values": [
+            151,
+            81
+          ],
+          "unit": "%",
+          "source": "WSJ / Fortune，2024-11",
+          "caption": "自2022年1月以来，两地银行存款增幅"
+        },
+        "title": "图瓦与布里亚特的银行存款增幅",
+        "source": "WSJ / Fortune，2024-11",
+        "caption": "图：自2022年1月以来，两地银行存款增幅（数据来源：WSJ / Fortune，2024-11）"
+      },
+      {
+        "file": "image_20261225_01_04.jpg",
+        "kind": "img",
+        "style": "D1",
+        "style_source": "rotation",
+        "prompt": "A snow-covered rural cemetery at the edge of a village in the Bryansk region: two very different gravestones stand side by side on the same grave, one a polished dark granite stone, the other a smaller rough concrete slab, fresh snow lying on top of each stone halfway covering the engraved names, a small old wooden Orthodox church with a green onion dome behind a low fence in the background, flat overcast winter light, empty white fields stretching to the horizon"
+      }
+    ],
+    "slot_id": "01",
+    "generated_at": "2026-12-25T03:52:40.445933+08:00",
+    "agent_model": "deepseek-ai/DeepSeek-V4-Pro",
+    "agent_seconds": 511.1,
+    "illustration_seconds": 170.8,
+    "illustration_fallback": false,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp47_rEWXlkAkoXL4-gHC-PcEQZFMfs509aK3t-7TzDTqpd",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp47_rEWXlkAkoXL4-gHC-PcEQZFMfs509aK3t-7TzDTqpd",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 4,
+    "published_at": "2026-12-25T04:04:20.014507+08:00"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "mode": "agent",
+  "title": "读书多的人，为什么痴呆来得晚、恶化更快",
+  "digest": "一条高赞评论说读书多的人痴呆来得晚、掉得慢。前半句有研究支持，后半句正好说反了：确诊之后，他们掉得更快。",
+  "lead": "一条拿到 1319 个赞的评论是这么说的：长期读书的人，脑子里存的知识多，能忘的东西也多，所以得了老年痴呆，发病进程会更慢，会先慢慢丢掉不重要的记忆。评论者接着自嘲，要是两个人同时得病，自己可能连名字都忘了，对方才刚忘掉伊朗前宗教领袖哈梅内伊。 前半句有大量研究撑腰，后半句的方向被研究说反了。读书多的人，痴呆确实来得更晚；确诊之后，他们掉得更快。",
+  "cover_image_prompt": "An elderly man in a cardigan reading a newspaper beside the window of a modest room, several worn books and a pair of reading glasses on the wooden table next to him, warm afternoon light falling across the page.",
+  "sources": "- Wilson RS, Wang T, Yu L, et al. 《Cognitive Activity and Onset Age of Incident Alzheimer Disease Dementia》，Neurology，2021：https://www.neurology.org/doi/10.1212/wnl.0000000000012388\n- 美国神经病学学会（AAN）新闻稿《Cognitive Activity and Onset Age of Incident Alzheimer Disease Dementia》，2021：https://www.aan.com/PressRoom/Home/PressRelease/4909\n- van Loenhoud AC, van der Flier WM, Wink AM, et al. 《Cognitive reserve and clinical progression in Alzheimer disease: A paradoxical relationship》，Neurology，2019：https://www.neurology.org/doi/10.1212/WNL.0000000000007821\n- 《Premorbid Reading Activity and Patterns of Cognitive Decline in Alzheimer Disease》，Archives of Neurology，2000：https://pubmed.ncbi.nlm.nih.gov/11115237/\n- Chang YH, Wu IC, Hsiung CA. 《Reading activity prevents long-term decline in cognitive function in older people: evidence from a 14-year longitudinal study》，International Psychogeriatrics，2021：https://www.cambridge.org/core/journals/international-psychogeriatrics/article/reading-activity-prevents-longterm-decline-in-cognitive-function-in-older-people-evidence-from-a-14year-longitudinal-study/3AE2A49067C17A4140EEBB49F394AACC\n- Ribot's law，Wikipedia：https://en.wikipedia.org/wiki/Ribot%27s_law\n- 中国痴呆与认知障碍诊治指南写作组《2018中国痴呆与认知障碍诊治指南（七）：阿尔茨海默病的危险因素及其干预》，2018\n- Amieva H, et al.，Annals of Neurology，2008（语义记忆损害约在诊断前12年出现的估算；转引自澎湃新闻·上海市精神卫生中心钱时兴，2021）",
+  "metadata": {
+    "pipeline_mode": "agent",
+    "pipeline_version": 2,
+    "topic_id": 351,
+    "title_source": "issue",
+    "suggested_title": "读书多的人，为什么痴呆来得晚、恶化更快",
+    "writing_style": "narrative",
+    "style_code": "T3",
+    "style_name": "工厂车间",
+    "image_styles": [
+      "Q3"
+    ],
+    "image_style_source": "agent",
+    "figures": [
+      {
+        "file": "image_20261224_01_01.jpg",
+        "kind": "chart",
+        "spec": {
+          "type": "bar",
+          "title": "认知活动水平与阿尔茨海默病平均发病年龄",
+          "labels": [
+            "认知活动最低的 10%",
+            "认知活动最高的 10%"
+          ],
+          "values": [
+            88.6,
+            93.6
+          ],
+          "unit": "岁",
+          "source": "Wilson et al., Neurology, 2021",
+          "caption": "1903 名老人平均随访 6.8 年，两端发病年龄相差约 5 年"
+        },
+        "title": "认知活动水平与阿尔茨海默病平均发病年龄",
+        "source": "Wilson et al., Neurology, 2021",
+        "caption": "图：1903 名老人平均随访 6.8 年，两端发病年龄相差约 5 年（数据来源：Wilson et al., Neurology, 2021）"
+      },
+      {
+        "file": "image_20261224_01_02.jpg",
+        "kind": "img",
+        "style": "Q3",
+        "style_source": "placeholder",
+        "prompt": "An elderly man reading a worn book in a modest sunlit living room, a cup of tea and reading glasses on the small wooden table, shelves of old books behind him, warm afternoon light coming through the window"
+      },
+      {
+        "file": "image_20261224_01_03.jpg",
+        "kind": "flow",
+        "spec": {
+          "direction": "LR",
+          "nodes": [
+            {
+              "id": "a",
+              "label": "认知储备高"
+            },
+            {
+              "id": "b",
+              "label": "跨过症状门槛需要更多脑病理"
+            },
+            {
+              "id": "c",
+              "label": "确诊时脑内病理更重"
+            },
+            {
+              "id": "d",
+              "label": "确诊后认知下降更快"
+            }
+          ],
+          "edges": [
+            [
+              "a",
+              "b",
+              "门槛更高"
+            ],
+            [
+              "b",
+              "c",
+              "发病更晚"
+            ],
+            [
+              "c",
+              "d",
+              "补偿见底"
+            ]
+          ],
+          "title": "门槛假说：储备高的人确诊后为什么掉得更快",
+          "caption": "机制解释，据 van Loenhoud et al., Neurology 2019，目前仍是假说"
+        },
+        "caption": "图：机制解释，据 van Loenhoud et al., Neurology 2019，目前仍是假说"
+      },
+      {
+        "file": "image_20261224_01_04.jpg",
+        "kind": "flow",
+        "spec": {
+          "direction": "TB",
+          "nodes": [
+            {
+              "id": "a",
+              "label": "新近记忆：昨天见了谁、要买什么"
+            },
+            {
+              "id": "b",
+              "label": "稍早的片段"
+            },
+            {
+              "id": "c",
+              "label": "久远且反复巩固的记忆：母语、老手艺"
+            }
+          ],
+          "edges": [
+            [
+              "a",
+              "b",
+              "先模糊"
+            ],
+            [
+              "b",
+              "c",
+              "后消失"
+            ]
+          ],
+          "title": "里博定律：遗忘的时间梯度",
+          "caption": "最近形成的记忆最先丢，最熟练、重复最多的内容最后消失"
+        },
+        "caption": "图：最近形成的记忆最先丢，最熟练、重复最多的内容最后消失"
+      }
+    ],
+    "slot_id": "01",
+    "generated_at": "2026-12-24T03:52:01.246340+08:00",
+    "agent_model": "deepseek-ai/DeepSeek-V4-Pro",
+    "agent_seconds": 437.9,
+    "illustration_seconds": 155.7,
+    "illustration_fallback": false,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp47_Jdl389Eu8Yj2lj6T5JyUwHG5mfHTZe_yVuT5yi7zeG",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp47_Jdl389Eu8Yj2lj6T5JyUwHG5mfHTZe_yVuT5yi7zeG",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 4,
+    "published_at": "2026-12-24T04:02:07.456215+08:00"
+  }
+}

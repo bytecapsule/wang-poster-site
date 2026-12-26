@@ -1,0 +1,180 @@
+{
+  "mode": "agent",
+  "title": "平成景气：日本泡沫的 51 个月，和今天的中国",
+  "digest": "1989 年最后一个交易日，日经收在 38,915.87 点，34 年后才被追上。这笔账日本付了三十年，今天的中国会怎么算？",
+  "lead": "1989 年 12 月 29 日，东京证券交易所的大纳会，平成元年的最后一个交易日。交易厅里挤满穿深色西装的人，电子屏上，日经平均指数停在 38,915.87 点。这天收盘之后，日本股市的纪录就冻在了这里。 这个数字再被超过，要等 34 年。2024 年 2 月 22 日，日经收在 39,098.68 点，屏前的人已经换了一代；中间隔着坏账、通缩、零利率的三十年。把日经推到那个高度的行情，后来被称为「平成景气」：1986 年 12 月到 1991 年 2 月，一共 51 个月，股价涨了约 224%，六大城市的地价指数涨了约三倍。 今天，中国在房地产见顶之后，被反复拿来和 1991 年的日本对照。值得重看的是那 51 个月本身。那段时间大家都信一句话：土地不会贬值。当年的每一步都有人负责、都有道理可讲，合在一起，却把日本送进了三十年的下坡路。",
+  "cover_image_prompt": "Tokyo Stock Exchange on December 29, 1989, the year-end closing session: a crowded trading floor with brokers in dark suits looking up at a giant red electronic board showing 38,915.87, the closing Nikkei number of the day",
+  "sources": "- 内閣府《景気基準日付》（第11循環 1986年12月－1991年2月）：https://www5.cao.go.jp/keizai3/getsurei/2016/10shihyou/shihyou3-1.pdf\n- 日本銀行《基準割引率および基準貸付利率（旧公定歩合）》：https://www.boj.or.jp/statistics/boj/other/discount/discount.htm\n- 楽天証券トウシル《1987年2月9日 NTT株が株式公開》：https://media.rakuten-sec.net/articles/-/51458\n- Wikipedia《総量規制》；Wikipedia《Japanese asset price bubble》：https://en.wikipedia.org/wiki/Japanese_asset_price_bubble\n- 日本経済新聞《1990年3月27日 不動産融資の総量規制》\n- AP News《Japan's Nikkei stock index tops 1989 record》2024-02-22：https://apnews.com/article/japan-nikkei-shares-record-economy-93003abeedbc99cf8f3dab78de78c298\n- 日本経済新聞《三重野康氏が死去 元日銀総裁、平成の鬼平》2012-04-18\n- nippon.com《1997年の今日 11月24日 山一証券自主廃業》：https://www.nippon.com/ja/articles/-/11757\n- Wikipedia《山一證券》《野澤正平》\n- García-Herrero & Xu, Bruegel Policy Brief《Will China's economy follow the same path as Japan's?》2025-02：https://www.bruegel.org/sites/default/files/2025-02/PB%2009%202025_1.pdf\n- Reuters《China's consumer prices stall in 2024》2025-01-09：https://www.reuters.com/markets/asia/chinas-consumer-inflation-slows-dec-2025-01-09/\n- 国家统计局《2024年国民经济和社会发展统计公报》：https://www.stats.gov.cn/sj/zxfb/202502/t20250228_1958817.html\n- 第一财经《独家专访辜朝明：资产负债表衰退？中国和日本不一样》2024-05-07：https://www.yicai.com/video/102098835.html\n- 任泽平团队《中国住房市值报告：2024》：https://finance.sina.com.cn/cj/2024-10-09/doc-incrwiqp0492568.shtml\n- Brookings《How long will China's real estate crisis last?》2026-04：https://www.brookings.edu/articles/how-long-will-chinas-real-estate-crisis-last/\n- World Bank Open Data、IMF World Economic Outlook（人均GDP、老龄化、城市化、政府债务口径）",
+  "metadata": {
+    "pipeline_mode": "agent",
+    "pipeline_version": 2,
+    "topic_id": 354,
+    "title_source": "issue",
+    "suggested_title": "平成景气：日本泡沫的 51 个月，和今天的中国",
+    "writing_style": "story",
+    "style_code": "Q2",
+    "style_name": "水墨国风",
+    "image_styles": [
+      "Q2"
+    ],
+    "image_style_source": "rotation",
+    "figures": [
+      {
+        "file": "image_20261221_01_01.jpg",
+        "kind": "flow",
+        "spec": {
+          "direction": "TB",
+          "title": "平成景气的传导链",
+          "nodes": [
+            {
+              "id": "plaza",
+              "label": "广场协议"
+            },
+            {
+              "id": "yen",
+              "label": "日元急升"
+            },
+            {
+              "id": "rate",
+              "label": "降息到 2.5%"
+            },
+            {
+              "id": "cash",
+              "label": "资金过剩"
+            },
+            {
+              "id": "asset",
+              "label": "股市与地价齐涨"
+            },
+            {
+              "id": "brake",
+              "label": "総量規制＋加息"
+            },
+            {
+              "id": "burst",
+              "label": "泡沫破裂"
+            },
+            {
+              "id": "drag",
+              "label": "坏账·通缩·三十年"
+            }
+          ],
+          "edges": [
+            [
+              "plaza",
+              "yen",
+              "美元对日元贬值"
+            ],
+            [
+              "yen",
+              "rate",
+              "出口受挫"
+            ],
+            [
+              "rate",
+              "cash",
+              "钱没有去处"
+            ],
+            [
+              "cash",
+              "asset",
+              "钱涌进股票和土地"
+            ],
+            [
+              "asset",
+              "brake"
+            ],
+            [
+              "brake",
+              "burst",
+              "最高点刹车"
+            ],
+            [
+              "burst",
+              "drag"
+            ]
+          ],
+          "caption": "1985 年广场协议到 1991 年泡沫破裂：每一环在当时都有道理，合起来是三十年的账单"
+        },
+        "caption": "图：1985 年广场协议到 1991 年泡沫破裂：每一环在当时都有道理，合起来是三十年的账单"
+      },
+      {
+        "file": "image_20261221_01_02.jpg",
+        "kind": "chart",
+        "spec": {
+          "type": "bar",
+          "title": "日本银行公定歩合",
+          "labels": [
+            "1985年",
+            "1987年2月",
+            "1989年12月",
+            "1990年3月",
+            "1990年8月"
+          ],
+          "values": [
+            5.0,
+            2.5,
+            4.25,
+            5.25,
+            6.0
+          ],
+          "unit": "%",
+          "source": "日本银行《基準割引率および基準貸付利率（旧公定歩合）》",
+          "caption": "降到 2.5% 后按兵不动两年多，三重野康上任后连续加息到 6.0%"
+        },
+        "title": "日本银行公定歩合",
+        "source": "日本银行《基準割引率および基準貸付利率（旧公定歩合）》",
+        "caption": "图：降到 2.5% 后按兵不动两年多，三重野康上任后连续加息到 6.0%（数据来源：日本银行《基準割引率および基準貸付利率（旧公定歩合）》）"
+      },
+      {
+        "file": "image_20261221_01_03.jpg",
+        "kind": "chart",
+        "spec": {
+          "type": "line",
+          "title": "日经 225：34 年才回到起点",
+          "labels": [
+            "1989-12",
+            "1992-08",
+            "2003-04",
+            "2024-02"
+          ],
+          "values": [
+            38915.87,
+            14309,
+            7607.88,
+            39098.68
+          ],
+          "unit": "点",
+          "source": "Nikkei / AP News / Wikipedia《Japanese asset price bubble》",
+          "caption": "从 1989 年峰顶到 2003 年谷底，再到 2024 年才收复"
+        },
+        "title": "日经 225：34 年才回到起点",
+        "source": "Nikkei / AP News / Wikipedia《Japanese asset price bubble》",
+        "caption": "图：从 1989 年峰顶到 2003 年谷底，再到 2024 年才收复（数据来源：Nikkei / AP News / Wikipedia《Japanese asset price bubble》）"
+      },
+      {
+        "file": "image_20261221_01_04.jpg",
+        "kind": "img",
+        "style": "Q2",
+        "style_source": "rotation",
+        "prompt": "A rusted \"売地\" (land for sale) sign post standing in waist-high overgrown weeds on the outskirts of Tokyo, far behind it a row of new apartment towers under a pale overcast sky, wide empty lot in the foreground"
+      }
+    ],
+    "slot_id": "01",
+    "generated_at": "2026-12-21T10:31:20.210569+08:00",
+    "agent_model": "deepseek-ai/DeepSeek-V4-Pro",
+    "agent_seconds": 1062.8,
+    "illustration_seconds": 187.8,
+    "illustration_fallback": false,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp47w7C6t0aZ4qvr9NHF5TzzfiabMRhXdR1Eipv9dtw9ceQ",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp47w7C6t0aZ4qvr9NHF5TzzfiabMRhXdR1Eipv9dtw9ceQ",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 4,
+    "published_at": "2026-12-21T10:52:24.148456+08:00"
+  }
+}

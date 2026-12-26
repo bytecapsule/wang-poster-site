@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><title>算力狂飙28倍，网络只涨2倍：AI的咽喉在通信</title><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/></head><body>
+<section style="max-width:677px;margin:0 auto;font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#3d3d3d;background:#fffdf8;padding:0 12px 32px;line-height:1.9;font-size:16px;">
+
+<div style="border-left:4px solid #f4a261;background:#fff8ee;padding:14px 14px;margin:0 0 28px;border-radius:0 8px 8px 0;font-size:15px;font-weight:600;color:#555;line-height:1.8;">GPT-6.3的一个demo里，模型连开12小时，用Blender建模、虚幻引擎组装，做出一个接近《赛博朋克2077》观感的可玩城市。看到这个demo的人大多在讨论AI要替代建模师和程序员，但换个角度看：模型每写一段脚本、每渲染一帧，背后都是一台GPU在满负荷工作，而它和另一台GPU之间同步参数、交换梯度时，走的是网络。</div>
+
+<figure style="margin:20px 0;text-align:center;"><img src="image_20261216_01_01.jpg" alt="" loading="lazy" style="max-width:100%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.06);"/></figure>
+<h2 style="font-size:18px;font-weight:700;color:#3d3d3d;margin:32px 0 12px;padding-left:12px;border-left:4px solid #f4a261;">数据搬家只能交给光</h2>
+<p style="margin:0 0 18px;line-height:1.9;">一组数字说清楚这个剪刀差。2020年到2024年，AI算力增长了28倍，同一时期PCIe互联带宽只涨了约2倍，GPU内存带宽约2.4倍。芯片每快一步，都要吃进更多数据；当一万张卡协同训练一个模型时，数据怎么在卡与卡之间搬得够快、搬得不丢，成了比算力本身更硬的瓶颈。</p>
+<p style="margin:0 0 18px;line-height:1.9;">英伟达第六代NVLink定义的单GPU带宽达到3.6 TB/s，远超铜缆在短距离内的物理极限，铜方案的可用距离被限制在一米以内。要把576颗GPU串成一个集群，数据搬家只能交给光。通信工程一度被看成管道化、夕阳化的行业，正在变成算力的咽喉。AI越强，越离不开它。</p>
+<figure style="margin:20px 0;text-align:center;"><img src="image_20261216_01_02.jpg" alt="" loading="lazy" style="max-width:100%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.06);"/></figure>
+<h2 style="font-size:18px;font-weight:700;color:#3d3d3d;margin:32px 0 12px;padding-left:12px;border-left:4px solid #f4a261;">巨头在囤光</h2>
+<p style="margin:0 0 18px;line-height:1.9;">第一层在机柜内部。光模块正在从周期生意变成结构性耗材。2026年全球AI集群用光模块与共封装光学（CPO）销售额预计260亿美元，连续两年60%增长；1.6T光模块进入规模出货，头部厂商2027年订单已大面积覆盖，部分客户给了2028年需求指引。订单能见度以年计，在光通信产业史上罕见。</p>
+<p style="margin:0 0 18px;line-height:1.9;">技术路线也在切换。1.6T时代硅光渗透率预计70%到80%，远高于800G时代的50%到60%。原因直接：1.6T速率下硅光方案的激光器成本只有传统方案的一成左右。硅光从选项之一变成默认路径。</p>
+<p style="margin:0 0 18px;line-height:1.9;">再往前一步的CPO，把光引擎和交换芯片封装在一起，2026年渗透率还只有0.5%，2030年预计到35%。台积电COUPE平台2026年6月量产，英伟达为此向Lumentum、Coherent各投20亿美元，锁定激光与光学组件产能。巨头在囤光。</p>
+<figure style="margin:20px 0;text-align:center;"><img src="image_20261216_01_03.jpg" alt="" loading="lazy" style="max-width:100%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.06);"/></figure>
+<h2 style="font-size:18px;font-weight:700;color:#3d3d3d;margin:32px 0 12px;padding-left:12px;border-left:4px solid #f4a261;">无损，从数据中心到工厂门口</h2>
+<p style="margin:0 0 18px;line-height:1.9;">第二层在数据中心之间。单中心装不下万亿参数模型，训练要向多中心分布式演进。中国电信与华为完成的现网验证里，跨1200公里的分布式大模型训练，性能达到单中心集中训练的97%以上，靠的是50毫秒WSON波长级保护倒换。</p>
+<p style="margin:0 0 18px;line-height:1.9;">这里的核心词是无损。对RDMA这类传输协议，2%的丢包就会让吞吐率归零，网络抖动直接等于算力损失。确定性网络、fgOTN硬管道、端到端时延可预期，这些过去够用就行的能力，现在成了AI训练的算力生命线。工信部已经把这件事变成量化考核：城域毫秒用算专项行动要求算力1毫秒时延圈覆盖率不低于75%。2026年上半年全国智能算力规模2185 EFLOPS、同比增长177%，日均Token调用量近175万亿、全球第一。每一笔调用都在换算力网络的运载力账。</p>
+<p style="margin:0 0 18px;line-height:1.9;">第三层最被低估，是算力接入的最后一公里。江苏是标本：全省300多个算力中心、250 EFLOPS算力，城域1毫秒、省内3毫秒时延圈已经建成。企业接入全光算网后，AI外观质检的全链路时延从50毫秒压到10毫秒以内，单日图像推理量破百万，良率提升8%，算力成本降30%。但全国数据揭示了缺口：综合接入点OTN覆盖率70.1%，其中100G OTN覆盖率只有15.34%。高速入算能力是明显短板，也是毫秒用算下一阶段的主战场。</p>
+<figure style="margin:20px 0;text-align:center;"><img src="image_20261216_01_04.jpg" alt="" loading="lazy" style="max-width:100%;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.06);"/></figure>
+<h2 style="font-size:18px;font-weight:700;color:#3d3d3d;margin:32px 0 12px;padding-left:12px;border-left:4px solid #f4a261;">机会长在缺口上</h2>
+<p style="margin:0 0 18px;line-height:1.9;">第四层是软件与调度。当算力像水电一样即取即用，网络必须学会调度资源：算力路由、任务式调度、网络数字孪生。华为给运营商提的方向是从卖带宽转向卖能力、卖服务。这一层玩的是协议、编排与平台，离应用最近，格局也最大，但对个人来说最需要跨学科积累。</p>
+<p style="margin:0 0 18px;line-height:1.9;">把四层串起来，机会的具体坐标就清楚了。投资视角盯缺口。200G EML光芯片缺口一度达60%，高端EML国产化率仅约4%；磷化铟衬底2026年全球需求预计260到300万片，有效产能只有60到75万片，价格一年上涨超65%。这些数字翻译过来就是：谁手里有料，谁就有定价权。上游光芯片、激光器、硅光工艺、高芯数光纤与连接器，比模块组装环节更稀缺、壁垒更高。</p>
+<p style="margin:0 0 18px;line-height:1.9;">求学视角押AI最难替代的技能。光学、硅光工艺、高速信号、网络协议与确定性传输，这些方向既需要数学物理功底，又需要工程经验积累，恰恰是AI最不容易自动化、也最需要资深判断的环节。纯靠调参、查手册的通用网络运维，是未来最容易被AI吸收的部分。</p>
+<p style="margin:0 0 18px;line-height:1.9;">两个问题值得盯着。第一，剪刀差会收敛还是继续拉大？如果算力增速持续快于互联带宽，网络这块最短的板会越来越值钱；但CPO成熟后，可插拔光模块的存量份额可能被快速侵蚀，卖模块变成卖技术授权，环节间的价值分配会再次转移。第二，光模块从周期品变耗材的判断，前提是AI资本开支不回落。Meta、微软2026年资本开支翻倍支撑了这个叙事，但如果2027到2028年云厂商回归理性、订单能见度从两年缩回一年，供应链上一半存货都会从安全垫变成风险敞口。追高光模块股的人，赌的不是技术，是资本开支的纪律性。</p>
+
+<h1 style="font-size:1.35em;font-weight:700;color:#1a1a1a;margin:0 0 16px;line-height:1.4;">算力狂飙28倍，网络只涨2倍：AI的咽喉在通信</h1>
+<div style="background:linear-gradient(135deg,#fff8ee,#ffecd2);border-radius:12px;padding:20px 16px;margin-top:36px;border:1px solid #f9c784;">
+<p style="margin:0 0 8px;font-size:15px;font-weight:600;color:#e76f51;">尾声</p>
+<p style="margin:0;font-size:14px;color:#666;line-height:1.9;">毫秒用算是政策驱动的建设周期，运营商和地方政府买单，受益顺序通常是主设备商先拿到订单，光器件和光纤随后，接入侧建设和行业应用最后。想踩节奏的话，顺序本身就是信息。</p>
+</div>
+
+
+
+<div style="text-align:center;margin-top:32px;padding-top:20px;border-top:1px dashed #f0e0c8;">
+<p style="font-size:13px;color:#aaa;margin:0;font-weight:500;">小汪老师的成长观察笔记</p>
+</div>
+
+</section>
+</body></html>

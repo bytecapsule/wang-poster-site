@@ -1,0 +1,47 @@
+{
+  "figures": [
+    {
+      "file": "image_20261223_01_01.jpg",
+      "kind": "img",
+      "style": "Q3",
+      "style_source": "placeholder",
+      "prompt": "A 1960s Tokyo family home where old and new coexist: in the narrow courtyard, a stone water well with a wooden bucket and a round wooden bathing tub, a mosquito incense coil and a wind chime under the eaves; through the open window, a family kneels on tatami inside watching a brand-new black-and-white television; a child's toy starter pistol lies on the floor near the doorway."
+    },
+    {
+      "file": "image_20261223_01_02.jpg",
+      "kind": "img",
+      "style": "Q3",
+      "style_source": "placeholder",
+      "prompt": "A modest Tokyo family at dinner in the early 1970s: the grandmother lifts a ladle of thin, almost colorless curry from the pot and holds it to the light with a worried look; a teenage girl and her brother sit at the low table with bowls of rice before them; the room is dim, a small printing press visible through the sliding door of the room turned office."
+    },
+    {
+      "file": "image_20261223_01_03.jpg",
+      "kind": "img",
+      "style": "Q3",
+      "style_source": "placeholder",
+      "prompt": "A fifteen-year-old girl in a school uniform stands in a classmate's spacious living room, looking up at floor-to-ceiling bookshelves filled with books, a grand piano by the window; she clutches her school bag, small and quiet in the room; through the window, the school grounds where some students ride horses."
+    },
+    {
+      "file": "image_20261223_01_04.jpg",
+      "kind": "chart",
+      "spec": {
+        "type": "bar",
+        "title": "日元兑美元汇率：广场协议前后",
+        "labels": [
+          "1985 广场协议前",
+          "广场协议后"
+        ],
+        "values": [
+          240,
+          120
+        ],
+        "unit": "日元/美元",
+        "source": "新井一二三《我这一代东京人》转引通行数据（日本银行历史汇率口径）",
+        "caption": "日元从 240 一路升到 120，日本人的海外购买力翻倍"
+      },
+      "title": "日元兑美元汇率：广场协议前后",
+      "source": "新井一二三《我这一代东京人》转引通行数据（日本银行历史汇率口径）",
+      "caption": "图：日元从 240 一路升到 120，日本人的海外购买力翻倍（数据来源：新井一二三《我这一代东京人》转引通行数据（日本银行历史汇率口径））"
+    }
+  ]
+}

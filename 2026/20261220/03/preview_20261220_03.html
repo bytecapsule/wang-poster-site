@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html><head><title>『千问语音比豆包稳』不是错觉：两种上屏机制</title><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/></head><body>
+<section style="max-width:677px;margin:0 auto;font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#3d3d3d;background:#fffdf8;padding:0 12px 32px;line-height:1.9;font-size:16px;">
+<div style="border-left:4px solid #f4a261;background:#fff8ee;padding:14px 14px;margin:0 0 28px;border-radius:0 8px 8px 0;font-size:15px;font-weight:600;color:#555;line-height:1.8;"><p style="margin:0 0 18px;line-height:1.9;">电脑上按住一个键说话，把语音直接灌进微信、Word 或浏览器，这件小事现在做得最起劲的是两家：千问和豆包。用久了的人会感到一个差别：千问的语音像先在别处把话整理好，再一次性放进输入框；豆包的则是一边说、字一边往外长，长到一半还会回头改自己。于是有人断言千问"更稳"。这个体感不是错觉，它在输入法工程里有两个名字，也各有各的适用场合。</p>
+</div>
+<h2 style="font-size:18px;font-weight:700;color:#3d3d3d;margin:32px 0 12px;padding-left:12px;border-left:4px solid #f4a261;">千问的路：先成稿，再上屏</h2>
+<p style="margin:0 0 18px;line-height:1.9;">2026 年 5 月 7 日，千问在电脑端上线了语音输入，官网是 ime.qianwen.com。它不单独发布输入法安装包，这个能力随千问电脑端应用一起提供。用法是按住快捷键说话：Windows 按右 Alt，Mac 按右 Command。按住的过程里，目标框里不会长出半个字，屏幕上只有一条"正在识别"的状态；松手或再按一次，千问完成识别，再做一轮整理，把口语里的语气词去掉，说错的字词改对，散句重新组织，最后把成稿一次性送到光标处。</p>
+<p style="margin:0 0 18px;line-height:1.9;">知乎上有用户做过实测。他口述的内容带着语气词，中途还说错一个名字，又自己纠正成"审判日号"。千问交出来的文字里，语气词没了，说错的字改对了，句子顺得像提前誊写了一遍。最让人安心的是这样一个细节：识别到一半反悔，直接取消重说，目标输入框里一个残字都不会留下。</p>
+<p style="margin:0 0 18px;line-height:1.9;">逻辑很简单：在整段话变成最终文字之前，目标输入框没被碰过一下。识别、整理的中间过程全在输入法自己的界面里完成，外界只看得见结果。这是先成稿、再上屏的做法，顺手还带了一项福利：口语转书面。说错了不要紧，说完再改，改的是成稿，不会拖着框里的文字一起被重写。千问官网的功能介绍里也有"边说话，文字边出现"的表述，但用户实测感受到的是另一回事：说话时只有状态条，文字等整理完才整体出现。</p>
+<p style="margin:0 0 18px;line-height:1.9;"><img alt="配图" src="image_20261220_03_01.jpg" style="max-width:100%;display:block;margin:20px auto;border-radius:8px;"/></p>
+<h2 style="font-size:18px;font-weight:700;color:#3d3d3d;margin:32px 0 12px;padding-left:12px;border-left:4px solid #f4a261;">豆包的路：让中间结果活在光标处</h2>
+<p style="margin:0 0 18px;line-height:1.9;">豆包输入法走的是另一条路。它按标准输入法形态安装（Mac 版 2026 年 3 月开始内测，5 月 13 日宣布 Mac 版正式上线），语音识别是流式的：按住说话的同一时刻，识别结果就实时出现在目标输入框的光标位置上。输入法工程里管这种显示叫内嵌预编辑（inline preedit），你看到的"文字在框里动来动去"，就是预编辑文本在跟着识别结果反复更新。</p>
+<p style="margin:0 0 18px;line-height:1.9;">有做过输入法的开发者在 v2ex 讨论里讲得更直白：豆包把语音输入的流式识别做到了 inline preedit 里面去。这种形态的好处是即时反馈，短句几乎零等待，说话即出字，用户体感更接近同步。代价是：识别还不确定的时候，光标处的文字会回头改自己。长句、网络抖动、同音字多的时候，光标跳来跳去，和已有的文字挤在一起；如果你同时在键盘上打字，两路输入还可能互相打断。豆包的识别准确率和方言能力在多端评测里口碑都不差，识别本身没有被流式拖累。</p>
+<p style="margin:0 0 18px;line-height:1.9;">可以拿同期另一款产品 vokie 做对照。它先识别、再由大模型整理约一秒，然后把成稿填进对话框。有人把两者的手感放在一起比较：豆包是松开按键文字已在框里，vokie 是松开后等一秒才见全文。同样是按住说话，两种时间感。</p>
+<p style="margin:0 0 18px;line-height:1.9;"><img alt="配图" src="image_20261220_03_02.jpg" style="max-width:100%;display:block;margin:20px auto;border-radius:8px;"/></p>
+<h2 style="font-size:18px;font-weight:700;color:#3d3d3d;margin:32px 0 12px;padding-left:12px;border-left:4px solid #f4a261;">composition 与 commit：两个词讲完整件事</h2>
+<p style="margin:0 0 18px;line-height:1.9;">两种做法的分水岭，Windows 输入法框架 TSF（Text Services Framework）里有现成的词。TSF 把上屏拆成两个阶段：composition，未确认文本，显示在光标处，还不算最终提交；commit，确认之后写进输入框。这个模型拼音用户天天在用：打拼音时，候选框里那串待选的字就是 composition，按下空格确认才完成 commit，语音输入复用的是同一条老路。先识别完再上屏的做法，是让识别的中间态只停留在输入法自己的区域里，最终文本只提交一次；流式插入的做法，则是把中间结果一直放在 composition 状态里，边识别边更新。</p>
+<p style="margin:0 0 18px;line-height:1.9;">开源项目把这句话写得明明白白。fcitx5-wetypex 是把微信输入法能力搬到 Linux Fcitx5 上的项目，它的语音输入文档里有一句原话："中间结果显示为预编辑，最终文本只提交一次。"另一个开源输入法 msime-windows（水杉输入法）在 2026 年 9 月的一次提交里写着："语音已定句子不再提前上屏，保持 TSF composition 连续。"这次提交改的，正是把此前会提前上屏的已定句段去掉，让语音结果在整句落定之前不打扰目标输入框。</p>
+<p style="margin:0 0 18px;line-height:1.9;">同一思路的老面孔还有不少：Windows 自带的 Win+H 语音输入、早期搜狗语音、微信语音转文字，多数都是先识别、确认，再写进输入框，差别是各家缓冲区深浅不一，确认步骤繁简不同。先识别完再上屏不是千问的发明，千问的独特之处，是把它做得顺手，还把整理这步做成了默认动作。</p>
+<p style="margin:0 0 18px;line-height:1.9;"><img alt="配图" src="image_20261220_03_03.jpg" style="max-width:100%;display:block;margin:20px auto;border-radius:8px;"/></p>
+<h2 style="font-size:18px;font-weight:700;color:#3d3d3d;margin:32px 0 12px;padding-left:12px;border-left:4px solid #f4a261;">稳和跟手，是同一枚硬币的两面</h2>
+<p style="margin:0 0 18px;line-height:1.9;">到这一步，千问稳这个体感已经有了工程解释：中间态被关在输入法自己的区域里，不进目标输入框，所以框里的文字永远不抖。但更稳不等于更好。豆包那套流式预编辑同样站得住：它要的是边说边看到字的即时反馈，这在短句里几乎零抖动，还省掉了等成稿的那一拍。</p>
+<p style="margin:0 0 18px;line-height:1.9;">两条路的适用场景正好反过来。要口述长段落、把口语整理成书面文字，先识别完再上屏完胜：没人想盯着一段五分钟的语音在框里反复变形。只想回一句话、下一个命令、打一个搜索词，流式更跟手：中间态的抖动在短句里几乎不出现，先成稿反而显得拖沓。不过千问多等的那一秒也不全是成本。整理这一步把口语里的自我纠正变成了成稿的一部分，说错、重说的过程都替你消化了，省下的是说完之后手工修改的那几分钟。等一拍换回不用再改，这笔账得放在一起算。</p>
+<p style="margin:0 0 18px;line-height:1.9;">这么看，稳和跟手说的是同一件事：两种路线要付的代价，发生的时刻不同。前者把成本放在等成稿的那一秒，后者把成本摊进识别过程里的每一次跳动。你更愿意等一拍再看全文，还是一边说一边看着字长出来，这个答案决定你该选哪家。</p>
+<p style="margin:0 0 18px;line-height:1.9;"><img alt="配图" src="image_20261220_03_04.jpg" style="max-width:100%;display:block;margin:20px auto;border-radius:8px;"/></p>
+<h1 style="font-size:1.35em;font-weight:700;color:#1a1a1a;margin:0 0 16px;line-height:1.4;">『千问语音比豆包稳』不是错觉：两种上屏机制</h1>
+<div style="background:linear-gradient(135deg,#fff8ee,#ffecd2);border-radius:12px;padding:20px 16px;margin-top:36px;border:1px solid #f9c784;">
+<p style="margin:0 0 8px;font-size:15px;font-weight:600;color:#e76f51;">尾声</p>
+<p style="margin:0;font-size:14px;color:#666;line-height:1.9;"><span style="display:block;margin:0 0 18px;line-height:1.9;">还有两条线可以继续追。移动端的搜狗、讯飞早就是先识别、确认、再进输入框的默认形态，桌面端却长期由流式把持，同一家公司为什么在手机和电脑上做出相反的交互选择，网上还没有让人信服的解释。另一条留给将来：千问多出来的那一拍等待，换回的是整理好的成稿；流式若把整理也做成实时，能不能把两条路的优点合到一处，还是整理天然需要完整上下文、流式天然只有半句话，目前都没有答案。选输入法之前，先想清楚自己要说的是一句，还是三分钟。</span>
+</p>
+</div>
+<div style="background:#f7f6f3;border-radius:8px;padding:12px 14px;margin-top:24px;"><p style="margin:0;font-size:12px;color:#8a857d;line-height:1.85;">素材与来源<br/>- 千问输入法官网（ime.qianwen.com），「开口成文」功能介绍<br/>- 腾讯新闻《千问PC端上线AI语音输入，免费功能能否撬动大模型新入口》，2026-05-08：https://news.qq.com/rain/a/20260508A03BAN00<br/>- AI工具集《千问输入法》，2026：https://ai-bot.cn/ime-qianwen/<br/>- V2EX《千问推出了 PC 语音输入，功能和 typeless 差不多》，2026-05-09：https://www.v2ex.com/t/1211319<br/>- 搜狐《豆包输入法 Mac 版体验：AI 语音输入的升维之战》，2026-04-02：https://www.sohu.com/a/1004547539_120333371<br/>- 腾讯新闻《豆包输入法Mac版正式上线，所有人都该试试AI语音输入了》，2026-05-13：https://news.qq.com/rain/a/20260513A04YOQ00<br/>- fcitx5-wetypex《流式语音输入》文档：https://github.com/sijin-xb/fcitx5-wetypex/blob/main/docs/voice-input.md<br/>- msime-windows 提交记录 78f8bd6：https://github.com/metasequoiaime/msime-windows/commit/78f8bd6<br/>- 知乎《有了千问语音输入法可以把键盘扔了，能动嘴就别动手》：https://zhuanlan.zhihu.com/p/2077367161371283521</p></div>
+<div style="text-align:center;margin-top:32px;padding-top:20px;border-top:1px dashed #f0e0c8;">
+<p style="font-size:13px;color:#aaa;margin:0;font-weight:500;">小汪老师的成长观察笔记</p>
+</div>
+</section>
+</body></html>

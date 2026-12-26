@@ -1,0 +1,32 @@
+{
+  "mode": "agent",
+  "title": "人脑就是个JEPA：眼睛只看开头，大脑预演全集",
+  "digest": "2017年的光点实验：只闪起点，大脑就把整条序列提前放完。视觉是一台先预测、后核对的机器。",
+  "lead": "2017 年 5 月，荷兰奈梅亨大学的磁共振扫描室里，受试者盯着屏幕上的一个光点。光点沿水平轨迹快速划过四个位置，一、二、三、四，循环往复。看了四分钟之后，实验人员只点亮第一个位置，后面三个位置一片漆黑。 按「眼睛是摄像头、大脑是录像机」的旧模型，视觉皮层里应该只有第一处亮点激起的一点反应。超快功能核磁共振拍到的却是另一幅画面：只闪了起点，初级视觉皮层里就卷起一波神经活动，沿着对应后三个位置的视野区域依次推进，模样和看到完整序列时几乎一样。光点没有亮，大脑把后半段放完了。 这波活动还是加速播放：真实序列走过的轨迹，大脑用不到一半的时间放完，时间压缩比约 2.2。眼睛只看开头，后面大半集是大脑自己演完的。",
+  "cover_image_prompt": "A single glowing dot at the left end of a dark horizontal track with four marked positions, three translucent afterimages of the dot sweeping across the remaining darkened positions, a large human head profile in the background with a wave of light traveling across its visual cortex, quiet laboratory setting",
+  "sources": "- Matthias Ekman, Peter Kok, Floris de Lange《Time-compressed preplay of anticipated events in human primary visual cortex》Nature Communications 8:15276，2017：https://www.nature.com/articles/ncomms15276\n- Yann LeCun《A Path Towards Autonomous Machine Intelligence》2022：https://openreview.net/forum?id=BZ5a1r-kVsf\n- Assran 等《Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture》arXiv:2301.08243，2023：https://arxiv.org/abs/2301.08243\n- Meta AI《V-JEPA: The next step toward advanced machine intelligence》2024-02-15：https://ai.meta.com/blog/v-jepa-yann-lecun-ai-model-video-joint-embedding-predictive-architecture/",
+  "metadata": {
+    "pipeline_mode": "agent",
+    "pipeline_version": 2,
+    "topic_id": 346,
+    "title_source": "issue",
+    "suggested_title": "人脑就是个JEPA：眼睛只看开头，大脑预演全集",
+    "writing_style": "narrative",
+    "style_code": "T0",
+    "style_name": "科技机械",
+    "slot_id": "02",
+    "generated_at": "2026-12-20T07:22:39.640949+08:00",
+    "agent_model": "deepseek-ai/DeepSeek-V4-Pro",
+    "agent_seconds": 338.0,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp472jCCG-tyIN0OkcvnyjBFg2l1stXrqSuQ_I4UqSMpJqa",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp472jCCG-tyIN0OkcvnyjBFg2l1stXrqSuQ_I4UqSMpJqa",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 4,
+    "published_at": "2026-12-20T07:28:32.843628+08:00"
+  }
+}

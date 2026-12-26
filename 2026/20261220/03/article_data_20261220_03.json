@@ -1,0 +1,34 @@
+{
+  "mode": "agent",
+  "title": "『千问语音比豆包稳』不是错觉：两种上屏机制",
+  "digest": "同样按住说话：千问先成稿再一次上屏，豆包边识别边往光标里怼。稳定与跟手，两种取舍。",
+  "lead": "电脑上按住一个键说话，把语音直接灌进微信、Word 或浏览器，这件小事现在做得最起劲的是两家：千问和豆包。用久了的人会感到一个差别：千问的语音像先在别处把话整理好，再一次性放进输入框；豆包的则是一边说、字一边往外长，长到一半还会回头改自己。于是有人断言千问\"更稳\"。这个体感不是错觉，它在输入法工程里有两个名字，也各有各的适用场合。",
+  "cover_image_prompt": "A person at a desk leaning toward a laptop, holding down the right Command key and speaking, a slim listening indicator strip floating over the screen while the chat window below stays untouched, late afternoon light",
+  "sources": "- 千问输入法官网（ime.qianwen.com），「开口成文」功能介绍\n- 腾讯新闻《千问PC端上线AI语音输入，免费功能能否撬动大模型新入口》，2026-05-08：https://news.qq.com/rain/a/20260508A03BAN00\n- AI工具集《千问输入法》，2026：https://ai-bot.cn/ime-qianwen/\n- V2EX《千问推出了 PC 语音输入，功能和 typeless 差不多》，2026-05-09：https://www.v2ex.com/t/1211319\n- 搜狐《豆包输入法 Mac 版体验：AI 语音输入的升维之战》，2026-04-02：https://www.sohu.com/a/1004547539_120333371\n- 腾讯新闻《豆包输入法Mac版正式上线，所有人都该试试AI语音输入了》，2026-05-13：https://news.qq.com/rain/a/20260513A04YOQ00\n- fcitx5-wetypex《流式语音输入》文档：https://github.com/sijin-xb/fcitx5-wetypex/blob/main/docs/voice-input.md\n- msime-windows 提交记录 78f8bd6：https://github.com/metasequoiaime/msime-windows/commit/78f8bd6\n- 知乎《有了千问语音输入法可以把键盘扔了，能动嘴就别动手》：https://zhuanlan.zhihu.com/p/2077367161371283521",
+  "metadata": {
+    "pipeline_mode": "agent",
+    "pipeline_version": 2,
+    "topic_id": 347,
+    "title_source": "issue",
+    "suggested_title": "『千问语音比豆包稳』不是错觉：两种上屏机制",
+    "writing_style": "narrative",
+    "style_code": "T1",
+    "style_name": "服务器机房",
+    "image_style_requested": null,
+    "image_style_source": "rotation",
+    "slot_id": "03",
+    "generated_at": "2026-12-20T12:14:20.980937+08:00",
+    "agent_model": "deepseek-ai/DeepSeek-V4-Pro",
+    "agent_seconds": 471.3,
+    "wechat_draft_media_id": "xzyzB2R_5xd4dG_UIxp47xdPVLzR7D5FlKNSJRTZC7sx3-IzYe12ZPGkMy9vVQDO",
+    "wechat_response": {
+      "media_id": "xzyzB2R_5xd4dG_UIxp47xdPVLzR7D5FlKNSJRTZC7sx3-IzYe12ZPGkMy9vVQDO",
+      "item": []
+    },
+    "draft_verified": true,
+    "push_attempts": 1,
+    "cover_permanent": true,
+    "draft_list_total": 3,
+    "published_at": "2026-12-20T12:22:24.486740+08:00"
+  }
+}

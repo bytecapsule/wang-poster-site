@@ -1,0 +1,114 @@
+{
+  "figures": [
+    {
+      "file": "image_20261224_01_01.jpg",
+      "kind": "chart",
+      "spec": {
+        "type": "bar",
+        "title": "认知活动水平与阿尔茨海默病平均发病年龄",
+        "labels": [
+          "认知活动最低的 10%",
+          "认知活动最高的 10%"
+        ],
+        "values": [
+          88.6,
+          93.6
+        ],
+        "unit": "岁",
+        "source": "Wilson et al., Neurology, 2021",
+        "caption": "1903 名老人平均随访 6.8 年，两端发病年龄相差约 5 年"
+      },
+      "title": "认知活动水平与阿尔茨海默病平均发病年龄",
+      "source": "Wilson et al., Neurology, 2021",
+      "caption": "图：1903 名老人平均随访 6.8 年，两端发病年龄相差约 5 年（数据来源：Wilson et al., Neurology, 2021）"
+    },
+    {
+      "file": "image_20261224_01_02.jpg",
+      "kind": "img",
+      "style": "Q3",
+      "style_source": "placeholder",
+      "prompt": "An elderly man reading a worn book in a modest sunlit living room, a cup of tea and reading glasses on the small wooden table, shelves of old books behind him, warm afternoon light coming through the window"
+    },
+    {
+      "file": "image_20261224_01_03.jpg",
+      "kind": "flow",
+      "spec": {
+        "direction": "LR",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "认知储备高"
+          },
+          {
+            "id": "b",
+            "label": "跨过症状门槛需要更多脑病理"
+          },
+          {
+            "id": "c",
+            "label": "确诊时脑内病理更重"
+          },
+          {
+            "id": "d",
+            "label": "确诊后认知下降更快"
+          }
+        ],
+        "edges": [
+          [
+            "a",
+            "b",
+            "门槛更高"
+          ],
+          [
+            "b",
+            "c",
+            "发病更晚"
+          ],
+          [
+            "c",
+            "d",
+            "补偿见底"
+          ]
+        ],
+        "title": "门槛假说：储备高的人确诊后为什么掉得更快",
+        "caption": "机制解释，据 van Loenhoud et al., Neurology 2019，目前仍是假说"
+      },
+      "caption": "图：机制解释，据 van Loenhoud et al., Neurology 2019，目前仍是假说"
+    },
+    {
+      "file": "image_20261224_01_04.jpg",
+      "kind": "flow",
+      "spec": {
+        "direction": "TB",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "新近记忆：昨天见了谁、要买什么"
+          },
+          {
+            "id": "b",
+            "label": "稍早的片段"
+          },
+          {
+            "id": "c",
+            "label": "久远且反复巩固的记忆：母语、老手艺"
+          }
+        ],
+        "edges": [
+          [
+            "a",
+            "b",
+            "先模糊"
+          ],
+          [
+            "b",
+            "c",
+            "后消失"
+          ]
+        ],
+        "title": "里博定律：遗忘的时间梯度",
+        "caption": "最近形成的记忆最先丢，最熟练、重复最多的内容最后消失"
+      },
+      "caption": "图：最近形成的记忆最先丢，最熟练、重复最多的内容最后消失"
+    }
+  ]
+}

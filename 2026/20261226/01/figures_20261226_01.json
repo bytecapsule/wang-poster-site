@@ -1,0 +1,114 @@
+{
+  "figures": [
+    {
+      "file": "image_20261226_01_01.jpg",
+      "kind": "flow",
+      "spec": {
+        "direction": "LR",
+        "title": "AI 2027 的分岔",
+        "nodes": [
+          {
+            "id": "a",
+            "label": "加速回环"
+          },
+          {
+            "id": "b",
+            "label": "放慢"
+          },
+          {
+            "id": "c",
+            "label": "竞赛"
+          },
+          {
+            "id": "d",
+            "label": "可治理的超级智能"
+          },
+          {
+            "id": "e",
+            "label": "失控或权力集中"
+          }
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "a",
+            "c"
+          ],
+          [
+            "b",
+            "d"
+          ],
+          [
+            "c",
+            "e"
+          ]
+        ],
+        "caption": "《AI 2027》推演的两条岔路：放慢，或竞赛（一份情景推演，不是预言）"
+      },
+      "caption": "图：《AI 2027》推演的两条岔路：放慢，或竞赛（一份情景推演，不是预言）"
+    },
+    {
+      "file": "image_20261226_01_02.jpg",
+      "kind": "chart",
+      "spec": {
+        "type": "bar",
+        "title": "全球数据中心用电量（TWh）",
+        "labels": [
+          "2024",
+          "2030 预测"
+        ],
+        "values": [
+          415,
+          945
+        ],
+        "unit": "TWh",
+        "source": "IEA，《Energy and AI》，2025-04-10",
+        "caption": "全球数据中心用电量预计六年翻一番，2030 年相当于今天日本全国一年的用电"
+      },
+      "title": "全球数据中心用电量（TWh）",
+      "source": "IEA，《Energy and AI》，2025-04-10",
+      "caption": "图：全球数据中心用电量预计六年翻一番，2030 年相当于今天日本全国一年的用电（数据来源：IEA，《Energy and AI》，2025-04-10）"
+    },
+    {
+      "file": "image_20261226_01_03.jpg",
+      "kind": "chart",
+      "spec": {
+        "type": "bar",
+        "title": "AI 将影响的工作比例",
+        "labels": [
+          "全球",
+          "发达经济体"
+        ],
+        "values": [
+          40,
+          60
+        ],
+        "unit": "%",
+        "source": "IMF，2024-01-14",
+        "caption": "IMF 估算：AI 将影响全球约四成、发达经济体约六成的岗位"
+      },
+      "title": "AI 将影响的工作比例",
+      "source": "IMF，2024-01-14",
+      "caption": "图：IMF 估算：AI 将影响全球约四成、发达经济体约六成的岗位（数据来源：IMF，2024-01-14）"
+    },
+    {
+      "file": "image_20261226_01_04.jpg",
+      "kind": "img",
+      "style": "Q0",
+      "style_source": "rotation",
+      "prompt": "On a broad grassland at dusk, a tall chain-link fence separates a flock of grazing white sheep from a cluster of glowing data-center buildings; the sheep look through the fence toward the lights."
+    },
+    {
+      "file": "image_20261226_01_05.jpg",
+      "kind": "photo",
+      "url": "https://github.com/user-attachments/assets/4d9b5f1a-49bf-4029-9b60-518a12593633",
+      "path": null,
+      "caption": "图：何新微博截图：《痴人说梦：超越AI的预言》（图源：用户提供（微博截图，原帖见新浪转载 sina.cn））",
+      "credit": "用户提供（微博截图，原帖见新浪转载 sina.cn）",
+      "license": "用户授权使用（线索素材，版权归原作者）"
+    }
+  ]
+}

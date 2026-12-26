@@ -1,0 +1,9 @@
+# 本次文体：story
+
+按 skills/wang-writing/SKILL.md 的顺序读参考 prompt：
+1. skills/wang-writing/references/story.md   （写作指令 + 文体说明 + 格式要求）
+2. skills/wang-writing/references/style-guard.md        （反 AI 腔守则）
+3. 标题：context.md 有「参考标题」时按 SKILL.md 的标题规则处理；没有则读
+   skills/wang-writing/references/title-editor.md
+
+字数：未指定（按 references 里的默认篇幅参考）
