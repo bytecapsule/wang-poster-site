@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html><head><title>HBM 是什么：AI 为什么在抢这块内存</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https: http: data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/></head><body>
+<h1 style="font-size:1.35em;font-weight:700;color:#1a1a1a;margin:0 0 16px;line-height:1.4;">HBM 是什么：AI 为什么在抢这块内存</h1>
+
+<section style="max-width:677px;margin:0 auto;font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#333b3d;background:#fbfdfc;padding:0 2px 32px;line-height:1.8;font-size:16px;">
+<div style="border-left:4px solid #2a9d8f;background:#eef6f4;padding:14px 10px;margin:0 0 22px;border-radius:0 8px 8px 0;font-size:16px;color:#334e4a;line-height:1.8;"><p style="margin:0 0 13px;line-height:1.8;">2015 年，AMD 的 Radeon R9 Fury X 只有 4GB 显存，带宽却有 512 GB/s。同期的显卡用 384-bit 的 GDDR5 总线，靠把显存频率往死里拉才追到这个数字。R9 Fury X 的办法看着不太像工程：把内存裸片叠成一摞，焊在 GPU 旁边。</p>
+<p style="margin:0 0 13px;line-height:1.8;">十年后，这一摞变成了 AI 芯片上最贵、最缺、也最受关注的一块。英伟达的 H100 挂着 80GB HBM3，带宽 3.35 TB/s；H200 加到 141GB、4.8 TB/s；B200 做到 192GB、8 TB/s。算力芯片的竞赛，越来越像一场内存的竞赛。</p>
+<p style="margin:0 0 13px;line-height:1.8;">要弄明白它们在抢什么，得先看清 HBM 到底解决了什么问题。</p>
+</div>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">车道很宽，车开得不快</h2>
+<p style="margin:0 0 13px;line-height:1.8;">最省事的加速办法是提高内存时钟。GDDR 一直这么干，从 GDDR5 到 GDDR6X 再到 GDDR7，单根引脚的速率一涨再涨。可时钟越高，信号在 PCB 走线上就越难保持干净，驱动功耗也跟着涨。</p>
+<p style="margin:0 0 13px;line-height:1.8;">HBM 选的是另一条路：时钟压到相对温和的水平，把并行线的数量拉到上千根。带宽的算法很朴素，接口宽度乘上每根线的速率：</p>
+<img alt="BW = \text{width} \times \text{rate} / 8" data-math="1" src="math_47014850ec.png" style="display:block;margin:16px auto;max-width:100%;height:auto;width:237px;"/>
+<p style="margin:0 0 13px;line-height:1.8;">以 JEDEC 的 HBM3 标准为例，一个堆栈 1024-bit 接口，每根引脚 6.4 Gbps，算下来是 819 GB/s。HBM4 把接口翻倍到 2048-bit，每根 8 Gbps，上限变成 2 TB/s。同样的算术，一张 RTX 4090 的 GDDR6X 总线是 384-bit 级别，带宽约 1 TB/s；DDR5 双通道再算上两根通道，也就 100 GB/s 上下。DDR5 和 GPU 显存之间差了十倍，HBM 再比 GDDR 高几倍。</p>
+<p style="margin:0 0 13px;line-height:1.8;"><img alt="配图" src="image_20270102_01_01.jpg" style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:6px;"/></p>
+<p style="margin:-6px 0 20px;font-size:13px;color:#8a857d;line-height:1.6;text-align:center;">图：对数轴：DDR5 双通道、RTX 4090 GDDR6X 与三代 AI 显存的带宽相差近两个数量级。（数据来源：NVIDIA H100/H200/B200 官方规格（HBM3/HBM3E）；DDR5 为双通道 DDR5-6000 量级估算；RTX 4090 为 GDDR6X）</p>
+<p style="margin:0 0 13px;line-height:1.8;">上千根线同时跑，物理上只有一种地方能容纳：芯片挨得足够近。PCB 上走不了 2048 根线，也扛不住这个速率。HBM 把多颗 DRAM 芯片垂直叠起来，层与层之间用硅通孔（TSV）打穿上千个孔，底部压一颗 base die 负责控制和对外通信。整摞内存和 GPU 并排放在一块硅中介层上，靠极短的走线互连。这就是 2.5D 封装。</p>
+<section style="background:#f5f2ee;border-radius:8px;padding:12px 14px;margin:16px 0;overflow-x:auto;"><p style="margin:0;font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.7;color:#2f2f2f;white-space:pre-wrap;word-break:break-word;"><span style="font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.7;">  [ DRAM die ]  ← 每层打上千个 TSV</span><br/><span style="font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.7;">  [ DRAM die ]</span><br/><span style="font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.7;">  [ DRAM die ]</span><br/><span style="font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.7;">  [ base die ]  ← 逻辑工艺，管时序和信号</span><br/><span style="font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.7;">  ───────────  微凸块</span><br/><span style="font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.7;">  [ 硅中介层 ]  ← 上千根线在这里并行</span><br/><span style="font-family:Menlo,Consolas,monospace;font-size:13px;line-height:1.7;">  [ GPU / ASIC ]</span></p></section>
+<p style="margin:0 0 13px;line-height:1.8;">线短了、数量多了，每一比特的传输功耗降下来，代价是布线复杂、封装贵、内存被焊死不能升级。后面所有的取舍都从这儿来。</p>
+<p style="margin:0 0 13px;line-height:1.8;">一句话：HBM 用封装换带宽。它是个系统，不是一颗更快的 DDR 颗粒。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">为什么别人抄不快</h2>
+<p style="margin:0 0 13px;line-height:1.8;">如果只是叠起来，HBM 早该到处都有。难的地方在良率和散热。</p>
+<p style="margin:0 0 13px;line-height:1.8;">堆 8 层，每一层都要打上千个 TSV 孔，层与层之间要精确对准、键合、填充。堆到 12 层，任何一层有缺陷，整摞可能报废。SK 海力士用的 Advanced MR-MUF 工艺，一大半作用就是压住芯片翘曲、把热量从层间导出去。底下那颗 base die 还得用逻辑工艺做，负责时序和信号完整性，等于在一摞内存底下塞一颗小控制器。</p>
+<p style="margin:0 0 13px;line-height:1.8;">这就解释了为什么 HBM 的扩产那么慢。它不是多挖一点 DRAM 晶圆产能就能解决的事，卡在 TSV、先进封装、base die、老化测试和散热上。SK 海力士、三星、美光三家的竞争，拼的是这些工艺，也是供应链。</p>
+<p style="margin:0 0 13px;line-height:1.8;">数字能看出难度。H100 SXM 上放了 5 个 HBM3 堆栈，凑出 80GB 和 3.35 TB/s；H200 换成 6 个 HBM3E 堆栈、每栈 24GB，才到 141GB 和 4.8 TB/s。到 HBM4，接口翻到 2048-bit，单栈带宽上限 2 TB/s，但封装面积和良率没跟着翻倍，所以厂商开始把注意力放在层数和容量上。</p>
+<p style="margin:0 0 13px;line-height:1.8;">2026 年 12 月 27 日，SK 海力士宣布 HBM4E 完成开发、8-High 32GB 版本开始量产。它把 8 颗 32Gb 的 DRAM 叠成一摞，接口速率超过 16 Gbps/pin，功耗效率比 HBM4 提升 20% 以上，用 1c DRAM、12nm base die 和 Advanced MR-MUF。按 JEDEC 的 2048-bit 接口乘上厂商给的 16 Gbps 推算，单堆栈上限约 4 TB/s。这个数字是算出来的，SK 海力士官方新闻里没有标称。同一条线上 12-High 的样品 2026 年 6 月已经送出，但这次先量产的是 8-High，说明客户此刻更在意的是把容量和层数控制在能稳定交付的水平。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">一个 token 要读一遍全部权重</h2>
+<p style="margin:0 0 13px;line-height:1.8;">AI 训练里，模型权重、梯度、Adam 优化器的两个动量、激活值都要放在 HBM 里。70B 参数的模型，光 FP16 权重就是 140GB；加上梯度和优化器状态，轻松突破 1TB，必须切到多卡多节点。这是容量问题。</p>
+<p style="margin:0 0 13px;line-height:1.8;">推理，尤其是 decode 阶段，问题换了张脸。每生成一个 token，模型都要把全部权重从内存里读一遍。批量小的时候，算得再快也没用，因为算力在等数据。做一个忽略所有开销的粗算：</p>
+<table style="border-collapse:collapse;width:100%;margin:16px 0;font-size:14px;table-layout:fixed;overflow-wrap:anywhere;">
+<thead>
+<tr>
+<th style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;background:#f5f2ec;font-weight:600;">卡</th>
+<th style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;background:#f5f2ec;font-weight:600;">带宽</th>
+<th style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;background:#f5f2ec;font-weight:600;">140GB 权重单请求上限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">H100</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">3.35 TB/s</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">约 24 token/s</td>
+</tr>
+<tr>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">H200</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">4.8 TB/s</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">约 34 token/s</td>
+</tr>
+<tr>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">B200</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">8 TB/s</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">约 57 token/s</td>
+</tr>
+</tbody>
+</table>
+<p style="margin:0 0 13px;line-height:1.8;">这组数字只能看量级。真实的 decode 还要读 KV cache，还要算 attention，还有调度开销，实际会低不少。但它把一件事说清楚了：<strong style="font-weight:700;">单请求、小批量的 decode，吞吐直接由 HBM 带宽除一遍权重字节数决定。</strong></p>
+<p style="margin:0 0 13px;line-height:1.8;">换个条件，结论会变。把批量提上去，同一份权重被多个请求共用，GPU 就从读内存变成读内存加算矩阵乘，带宽不再是唯一的墙。用 FP16 稠密算力除以带宽，H100 大约 295、B200 大约 281，这是把流式计算榨干的临界批量。常见的在线推理里批量到不了这个数，所以 HBM 仍然是瓶颈，只是卡在别的档位上。</p>
+<p style="margin:0 0 13px;line-height:1.8;">这套思路不是 2026 年才有。1995 年 Wulf 和 McKee 在 ACM 上写了一篇《Hitting the Memory Wall》，说处理器性能一年涨 60%、内存延迟一年涨不到 10%，两者的差距终有一天要由内存来定。三十年后，这个预言落到了每张 AI 卡上。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">它和 DDR、GDDR 不是同一件事</h2>
+<p style="margin:0 0 13px;line-height:1.8;">三者常被放在一起比，但用途不同，硬件形态也不同。</p>
+<p style="margin:0 0 13px;line-height:1.8;">DDR5 插在主板 DIMM 插槽里，64-bit 每通道，双通道 100 GB/s 量级，容量 32 到 128GB，延迟低、能升级、价格便宜，给 CPU 当通用内存。GDDR6X 焊在显卡 PCB 上，32-bit 一颗，整卡 384-bit，靠高时钟拿到 1 TB/s，容量 16 到 24GB，给游戏和图形业务。HBM3E 和 HBM4 是 1024 到 2048-bit 每堆栈，8 个堆栈的 GPU 能到 4.8 到 8 TB/s，容量 80 到 192GB，靠 3D 堆叠和 2.5D 封装，焊死不能换，贵、难造，但每比特功耗低。</p>
+<p style="margin:0 0 13px;line-height:1.8;"><img alt="配图" src="image_20270102_01_02.jpg" style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:6px;"/></p>
+<p style="margin:-6px 0 20px;font-size:13px;color:#8a857d;line-height:1.6;text-align:center;">图：带宽 = 接口宽度 × 速率：HBM 靠并行车道多。（数据来源：NVIDIA 与 JEDEC 资料；GDDR6X 整卡以 RTX 4090 的 384-bit 为例）</p>
+<p style="margin:0 0 13px;line-height:1.8;">消费级显卡不用 HBM，账算得很清楚：TSV、堆叠、硅中介层、良率，每一项都在加钱；单个堆栈 24 到 36GB，游戏卡只要十几 GB；坏了不能换；封装还占空间。GDDR 在这几个维度上都够用。AI 芯片愿意为 HBM 付钱，是因为它卡在吞吐上，省下来的时间比省下来的钱更值钱。</p>
+<p style="margin:0 0 13px;line-height:1.8;">还有一个容易混的地方：HBM 不是缓存。GPU 里的 L2 cache 是几十 MB 的 SRAM，延迟极低，装热点数据；HBM 是几十 GB 的主内存，靠 TB/s 的吞吐喂矩阵乘。Tensor Core 要算一次矩阵乘，数据得从 HBM 经 L2、SM 的 shared memory、寄存器一路搬过去。把它叫更快的显存只算说对了一半，它还改变了容量、功耗、封装和成本结构。</p>
+<p style="margin:0 0 13px;line-height:1.8;"><img alt="配图" src="image_20270102_01_03.jpg" style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:6px;"/></p>
+<p style="margin:-6px 0 20px;font-size:13px;color:#8a857d;line-height:1.6;text-align:center;">图：HBM 是 GPU 的主内存，不是缓存；Tensor Core 算矩阵乘前，数据要逐级搬过去。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">为什么是三家，为什么在抢</h2>
+<p style="margin:0 0 13px;line-height:1.8;">HBM 的供给链条很短，也很挤。TSV 打孔、晶圆减薄、堆叠键合、封装测试，每一道都要专用设备；base die 要用逻辑工艺做，和存储厂的看家手艺不同；封装还要和台积电的 CoWoS 这类产能绑定。扩一条线要按年算。</p>
+<p style="margin:0 0 13px;line-height:1.8;">需求端则在同一条曲线上往上冲：模型从亿级走到千亿级，单卡 80GB 装不下；GPU 的 FLOPS 涨得比带宽快，差距就是那道内存墙。HBM 用更多引脚、更高堆叠、更短互连去追算力，才长成今天的样子。</p>
+<p style="margin:0 0 13px;line-height:1.8;">竞争因此落在良率、层数和散热上，不是多挖产能。谁先量产 8-High、12-High，谁先把 HBM4E 的 16 Gbps 做到稳定，谁就能在客户的下一代芯片上占住位置。JEDEC 在 2025 年 4 月发布的 HBM4 标准把每堆栈的独立通道从 16 个翻到 32 个，接口 2048-bit，上限 2 TB/s。标准定了，剩下的看谁造得出来。</p>
+<div style="background:#eef6f4;border-radius:12px;padding:18px 16px;margin-top:36px;border:1px solid #a9d6cf;">
+<p style="margin:0 0 8px;font-size:15px;font-weight:600;color:#2a7a70;">小结</p>
+<p style="margin:0;font-size:14px;color:#4f6162;line-height:1.85;"><span style="display:block;margin:0 0 13px;line-height:1.8;">下次看到 AI 芯片的规格表，先别只盯 TOPS。找一下 HBM 的容量和带宽行，再想想你那个模型的 decode 阶段，每生成一个字要在内存里读多少字节。算一遍，就知道它为什么值这个价。</span>
+<span style="display:block;margin:0 0 13px;line-height:1.8;">还有一个能自己核对的点：推理批量够大时，算力会重新成为墙，HBM 给的是上限；批量小、上下文长的时候，容量先见底，那时缺的是 GB，不是 TB/s。这两件事常常同时发生。</span>
+</p>
+</div>
+<div style="background:#f7f6f3;border-radius:8px;padding:12px 14px;margin-top:24px;"><p style="margin:0;font-size:12px;color:#766f68;line-height:1.85;overflow-wrap:anywhere;word-break:break-word;">素材与来源<br/>- SK hynix Newsroom《SK hynix Completes Development and Begins Mass Production of 'HBM4E'》2026-12-27 https://news.skhynix.com/en/mass-production-hbm4e<br/>- SK hynix Newsroom《SK hynix Ships World's First 12-Layer HBM4 Samples to Customers》2025-03-19 https://news.skhynix.com/sk-hynix-ships-world-first-12-layer-hbm4-samples-to-customers<br/>- JEDEC《JEDEC and Industry Leaders Collaborate to Release JESD270-4 HBM4 Standard》2025-04-16 https://www.jedec.org/news/pressreleases/jedec®-and-industry-leaders-collaborate-release-jesd270-4-hbm4-standard-advancing<br/>- JEDEC《High Bandwidth Memory (HBM4) DRAM, JESD270-4A》标准页 https://www.jedec.org/standards-documents/docs/jesd270-4a<br/>- NVIDIA H100 / H200 / B200 官方数据中心 GPU 规格页（HBM3 3.35 TB/s、HBM3E 4.8 / 8 TB/s）<br/>- AMD《Radeon R9 Fury X》产品规格（2015，4GB HBM、4096-bit、512 GB/s）<br/>- Wulf, W. A. &amp; McKee, S. A.《Hitting the Memory Wall: Implications of the Obvious》ACM SIGARCH Computer Architecture News, 1995</p></div>
+<div style="text-align:center;margin-top:32px;padding-top:20px;border-top:1px dashed #cfe3df;">
+<p style="font-size:13px;color:#9db2ad;margin:0;font-weight:500;">小汪老师的成长观察笔记</p>
+</div>
+</section>
+</body></html>

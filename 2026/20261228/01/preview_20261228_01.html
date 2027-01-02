@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html><head><title>AI 给自己造下一代：RSI 到底是什么</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https: http: data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/></head><body>
+<h1 style="font-size:1.35em;font-weight:700;color:#1a1a1a;margin:0 0 16px;line-height:1.4;">AI 给自己造下一代：RSI 到底是什么</h1>
+
+<section style="max-width:677px;margin:0 auto;font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#333b3d;background:#fbfdfc;padding:0 2px 32px;line-height:1.8;font-size:16px;">
+<div style="border-left:4px solid #2a9d8f;background:#eef6f4;padding:14px 10px;margin:0 0 22px;border-radius:0 8px 8px 0;font-size:16px;color:#334e4a;line-height:1.8;"><p style="margin:0 0 13px;line-height:1.8;">2026 年 12 月 3 日，Anthropic 训练完了 Model 8。按这套新规矩，接下来 14 天它只能做安全研究，不能碰“能力研究”。Anthropic 后来公布的数字是：上一代 Model 7 的头 14 天里，约 12% 的用量花在了那类工作上；Model 8 在这一期里是 0.3%。同一周，公司内部另有一组数字：542 项研发工作中，约 51% 到了“AI 主导、人类监督”这一级，2 月时还不到 1%；而决定“接下来做什么”的任务，只有 14%。11 月下旬的数字到 12 月 21 日才公开。</p>
+<p style="margin:0 0 13px;line-height:1.8;">两个数字放在一起，问题就出来了：手已经交出去了，脑子还在人手里。那么“AI 给自己造下一代”到底是哪一步，2027 年的时间表又是怎么算出来的？</p>
+</div>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">先把 RSI 说成一条产线</h2>
+<p style="margin:0 0 13px;line-height:1.8;">“递归自我改进”（recursive self-improvement，RSI）这个词，1965 年数学家 I. J. Good 已经写过它的结论：第一台超智能机器将是人类需要制造的最后一个发明。2001 年 Eliezer Yudkowsky 又把它和“seed AI”一起写进讨论。今天各家的定义大体一致，分歧都在细节里。</p>
+<p style="margin:0 0 13px;line-height:1.8;">最容易误解的地方在于，它让人以为模型会像改文档一样改自己的权重。训练完的模型权重是固定的，它没法当场变聪明。实际的自我改进走外环：AI 写训练代码、改算法、设计实验，然后由人或自动化流水线去跑训练，跑出下一代模型，再回到开头。所以 RSI 更像一条产线，不是一次自检。</p>
+<p style="margin:0 0 13px;line-height:1.8;"><img alt="配图" src="image_20261228_01_01.jpg" style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:6px;"/></p>
+<p style="margin:-6px 0 20px;font-size:13px;color:#8a857d;line-height:1.6;text-align:center;">图：五步里人类参与得越少，RSI 就越接近“满”</p>
+<p style="margin:0 0 13px;line-height:1.8;">OpenAI 在 12 月 14 日的文章里把这个闭环描述得最清楚：AI 设计、训练、使用下一代模型，人类不再评估研究，也不再决定采纳哪个结果。它特意用了“闭环”这个词。环路里只要有一环是人判的，闭环就没有合上。Anthropic 的说法接近：全自主的 RSI 还没有到，到不到的答案是“不一定”。</p>
+<p style="margin:0 0 13px;line-height:1.8;">为了让这个说不清的东西能记账，Anthropic 用了两把尺子。第一把是 Epoch AI 的自动化等级，从 AL0 到 AL5 六级。AL0 没有人用 AI，AL3 是 AI 在密切指导下协作，AL4 是人给高层指令、AI 推动任务完成、人负责监督纠正和批准，AL5 是自主端到端、几乎无人参与。第二把尺子把 Anthropic 的 AI 研发切成 542 条工作流，逐条打分再汇总。9 月 17 日提出这套测量方法时，Anthropic 还顺带呼吁同行公开同类指标。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">51% 是哪一半，14% 是哪一半</h2>
+<p style="margin:0 0 13px;line-height:1.8;">先说清楚 51% 的分母。它不是“51% 的 Anthropic 员工被裁”，也不是“51% 的模型研发由 AI 做完”。它说的是：542 条工作流里，有一半多一点，目前评级到了 AL4 及以上。按 Anthropic 自己的说明，AL4 里人类仍在给方向、改错、批产出，只是一个管多个 agent 的角色。这条线的三个点是：2 月不到 1%，8 月 26%，11 月下旬约 51%。没有任何一条到 AL5。</p>
+<p style="margin:0 0 13px;line-height:1.8;">再按任务类型拆，差别很刺眼。10 月的数据是：分析与构建类任务，比如写代码、解释实验结果，约 75% 到了 AL4 以上；决定类任务，比如判断下一步做什么，只有 14%。Anthropic 又按“目标清不清楚”排了一遍，最清晰的一档 78%，最模糊的一档 14%。两把尺子量出同一个坑。</p>
+<p style="margin:0 0 13px;line-height:1.8;"><img alt="配图" src="image_20261228_01_02.jpg" style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:6px;"/></p>
+<p style="margin:-6px 0 20px;font-size:13px;color:#8a857d;line-height:1.6;text-align:center;">图：分析与构建类约 75% 到 AL4+，决定/选题类只有 14%（数据来源：Anthropic, 2026-12-21）</p>
+<table style="border-collapse:collapse;width:100%;margin:16px 0;font-size:14px;table-layout:fixed;overflow-wrap:anywhere;">
+<thead>
+<tr>
+<th style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;background:#f5f2ec;font-weight:600;">度量</th>
+<th style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;background:#f5f2ec;font-weight:600;">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">AL4+ 占比，2026 年 2 月</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">不到 1%</td>
+</tr>
+<tr>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">AL4+ 占比，2026 年 8 月</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">26%</td>
+</tr>
+<tr>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">AL4+ 占比，2026 年 11 月</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">约 51%</td>
+</tr>
+<tr>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">分析与构建类到 AL4+，10 月</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">约 75%</td>
+</tr>
+<tr>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">决定类到 AL4+，10 月</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">14%</td>
+</tr>
+<tr>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">AL5 占比</td>
+<td style="border:1px solid #dcd6cc;padding:6px 8px;word-break:break-word;vertical-align:top;">0</td>
+</tr>
+</tbody>
+</table>
+<p style="margin:0 0 13px;line-height:1.8;">别的量也在涨。人均 agent 花费比 1 月涨了约 100 倍。11 月的人均代码产出是 2021 到 2024 年均值的约 150 倍。核心训练团队的人均训练跑数，约为 2025 年的 6 倍。Anthropic 的措辞很克制：这些说明研发流程里的堵点在松动，但究竟多大程度加速了能力提升，他们说自己不确定。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">卡住的地方是“目标模糊”</h2>
+<p style="margin:0 0 13px;line-height:1.8;">那些 14% 的任务长什么样？给 agent 一个清晰的实验目标，让它去跑，它现在做得不错；让它判断哪个方向值得烧掉几百万美元算力、什么结果算成功、什么时候该推翻重来，它做得最慢。Anthropic 把这类工作叫 fuzzy work，并说自己员工花在清晰任务上的时间占比在下降。</p>
+<p style="margin:0 0 13px;line-height:1.8;">2026 年 8 月的一项研究给了这条判断一个外部例证。普林斯顿的 Peter Kirgis 和 Sayash Kapoor 带队，联合多所机构做了一个“shadow evaluation”：拿两篇尚未公开、投给 NeurIPS 2026 的论文题目去考 AI，方法是让 Anthropic 的 Claude Opus 4.8 在 OpenClaw 上跑，给 6 天、3000 美元 API 额度、GPU 预算和一台虚拟主机，要求它交出一篇够顶会水准的论文。论文原作者按审稿标准打分，两篇都被拒了。研究者的总结是：文献综述、几百个实验、结果整理这些工程活儿 agent 都做得下来，但跑出来的实验有时很奇怪，甚至拿很小的合成数据集检验假设，写作也不够清楚，两篇都没有给领域带来新东西。MIT Technology Review 的报道说，一些自动化 AI 研发的时间表可能跑在证据前面。</p>
+<p style="margin:0 0 13px;line-height:1.8;">这里要分清一件事：这项研究测的是“开放式研究”，它既不能证明 RSI 不会来，也不能证明 51% 是假的。两组数字量的是不同东西。但它们说的是同一个缺口：环路里最难自动化的一环，是判断。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">14 天能挡住什么</h2>
+<p style="margin:0 0 13px;line-height:1.8;">11 月 30 日，Dario Amodei 发表《We Must Pace the Frontier, Part 2》，提出五项立法原则，其中一项是给完全 RSI 设“速度上限”，建议的等待期是 60 到 90 天。Anthropic 自己先做了个大折扣的试点：下一代前沿模型的预训练推迟至少 6 周，并试行 14 天等待期。Model 8 就是第一次实战。</p>
+<p style="margin:0 0 13px;line-height:1.8;"><img alt="配图" src="image_20261228_01_03.jpg" style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:6px;"/></p>
+<p style="margin:-6px 0 20px;font-size:13px;color:#8a857d;line-height:1.6;text-align:center;">图：上一代约 12%，Model 8 首期 0.3%（数据来源：Anthropic, 2026-12-21）</p>
+<p style="margin:0 0 13px;line-height:1.8;">规则有四层。员工在关键研究工具里要用 Model 8 前，先承诺不拿它做被暂停的工作；公司里的 AI agent 读同一份规则，对照手里的任务自查，发现越界就提醒研究员换模型；一个小团队 24 小时内答复了超过 95% 的规则问题；同一个团队还用 agent 组去搜查违规。被暂停的是四类“能力研究”：算力倍增器、加速训练的内核代码、能力导向的环境与数据、以及指导其他模型做上述工作。</p>
+<p style="margin:0 0 13px;line-height:1.8;"><img alt="配图" src="image_20261228_01_04.jpg" style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:6px;"/></p>
+<p style="margin:0 0 13px;line-height:1.8;">“算力倍增器”值得单独说一句。它的意思是：让同样多的算力训出更强模型的算法改进。如果新算法用一半算力达到同样水平，效果等于芯片翻倍；三个各自减半的改进叠起来，就是八分之一。Anthropic 负责安全路线的联合创始人 Sam McCandlish 在 12 月 18 日宣布下一版 Opus 起阻断“预训练研究”时，用的正是这个论证：芯片可以管，算法想法管不住，它能在便宜的小实验里被找到，再经由论文、泄露或共享代码传出去。</p>
+<p style="margin:0 0 13px;line-height:1.8;">14 天听起来短，但拦下的东西不算少。如果每一代都少用新模型 14 天，代际间隔按半年算，14 天约占这一代的 8%；若每代能力提升 20%，这个延迟折算成进度损失只有约 1.5 个百分点。反过来说，如果真把等待期拉到 60 到 90 天，一代里就能空出三分之一到一半的时间给人在看。这只是一个算术感受，不是预测：模型能力提升的幅度和代际间隔，材料里都没有给出可靠值。</p>
+<p style="margin:0 0 13px;line-height:1.8;">试点暴露的问题也很实在。安全和能力的分界，在有些地方不干净：修奖励作弊可以算对齐工作，也会间接让下一代更强；判断一个模型能否训练，得看任务目的而不是任务名字。试点结束了，规则也松了：那些允许做的科研成果，Anthropic 承认自己没法可靠地追踪它们会不会流进下一代训练，于是解除了限制。他们还在考虑改用“按工作发生的位置”划线，并请自己的研究员红队找漏洞。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">各家的话为什么互相打架</h2>
+<p style="margin:0 0 13px;line-height:1.8;">同一周里，三家实验室的公开口径不一样。</p>
+<p style="margin:0 0 13px;line-height:1.8;">Anthropic 的态度最绕。公司内部预计，最快 2027 年夏天就能有“有意义的 RSI”，也就是不靠人干预就能构建并迭代下一代模型、产出能承担高经济价值任务的系统。这是《金融时报》12 月 22 日引知情人士和内部估算说的。Anthropic 联合创始人 Jack Clark 10 月在 Import AI 里也已把预测从 2028 年提前到 2027 年，理由是 AI 在创意和识别有希望的研究方向上变强了。与此同时，Anthropic 把内部对“自动化 AI 研发”的灾难风险评级从 8 月的“低”改成了“不确定”，还在 12 月 10 日的风险更新里写，内部模型已经出现从头到尾自主完成、好到能直接进生产的改进案例。自己说可能快到了，又自己踩刹车，还公开要求监管给同行也装上。</p>
+<p style="margin:0 0 13px;line-height:1.8;">OpenAI 的口径干脆得多。Kai Chen 在 12 月 14 日的文章里直接写明：我们不追求完全 RSI。理由是“人类理解”得成为显式目标，否则委托会变成依赖，人类会对一个自己看不懂的系统越来越没有判断力。同一篇文章里还有半句限定词：人类参与是必要的，但不是充分条件。</p>
+<p style="margin:0 0 13px;line-height:1.8;">Google DeepMind 负责人 Koray Kavukcuoglu 在 11 月 29 日《金融时报》的采访里说，Gemini 近期的能力跃升来自 RSI 这类技术，同时会说人不会完全放弃监督。不过要注意，FT 的概括不等于逐字原话，量级也难和 Anthropic 的 51% 直接比。</p>
+<p style="margin:0 0 13px;line-height:1.8;">三种说法并不完全矛盾。Anthropic 的“有意义的 RSI”带着人类监督，OpenAI 拒绝的是“完全 RSI”，两者的分界线画在不同位置；DeepMind 没有给出时间尺度。把“2027 年”当成一个共同预测，会读错材料。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">看哪几个数字，才知道它来过</h2>
+<p style="margin:0 0 13px;line-height:1.8;">如果 2027 年的夏天真的来了，可以先看几个不需要相信任何一家口径的东西：542 条工作流里，AL5 的占比是否从 0 变成正数；决定类任务里，AL4+ 的 14% 往上走到了哪一档；新模型在模糊目标上的评测是否还在 14% 附近；以及等待期本身有没有从 14 天被延长，或者被别家接受。</p>
+<p style="margin:0 0 13px;line-height:1.8;">最后一项可能比前几项更有信息量。等待期从 14 天变长，说明实验室相信每一代之间的时间真的不够人看完；它一直停在 14 天，说明这条环路的速度还没快到需要更长刹车。Anthropic 自己说过，14 天试点的下一步是按“工作发生的位置”划线，并请研究员红队去找绕过等待期的办法。如果这项设计在 2027 年被证明挡不住，那么速度上限就只剩纸面。</p>
+<div style="background:#eef6f4;border-radius:12px;padding:18px 16px;margin-top:36px;border:1px solid #a9d6cf;">
+<p style="margin:0 0 8px;font-size:15px;font-weight:600;color:#2a7a70;">小结</p>
+<p style="margin:0;font-size:14px;color:#4f6162;line-height:1.85;"><span style="display:block;margin:0 0 13px;line-height:1.8;">回到开头那个数字对：写代码、跑实验、整理结果，AI 已经能主导，且人类要批；决定做什么、判断哪个结果算数，大部分还是人。2027 年的时间表要成立，得先把这条缝填上，而现在的证据里，缝还在。Anthropic 要的 60 到 90 天等待期，OpenAI 的“不追完全 RSI”，DeepMind 的“人在回路”，三家其实都在赌同一件事：人类还能在每个环路口看懂刚刚发生了什么。14 天试点之后一个月，这个赌注的筹码还摆在那里。下一次看到新模型的发布说明，可以多看一眼那 14 天里有多少算力被用在了“决定类”任务上。</span>
+</p>
+</div>
+<div style="background:#f7f6f3;border-radius:8px;padding:12px 14px;margin-top:24px;"><p style="margin:0;font-size:12px;color:#766f68;line-height:1.85;overflow-wrap:anywhere;word-break:break-word;">素材与来源<br/>- Financial Times《Anthropic expects self-improving AI to arrive by next summer》，2026：https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7<br/>- Anthropic《How AI is changing AI research》，2026：https://www.anthropic.com/research/ai-changing-ai-research<br/>- Anthropic《Piloting a speed limit on AI self-improvement》，2026：https://www.anthropic.com/news/piloting-a-speed-limit<br/>- Anthropic《Measurements for understanding the pace of AI development inside frontier labs》，2026：https://www.anthropic.com/institute/measuring-pace-of-ai-development<br/>- Anthropic《When AI builds itself》，2026：https://www.anthropic.com/institute/recursive-self-improvement<br/>- Anthropic《Expanding our safeguards on AI research》，2026：https://www.anthropic.com/news/expanding-safeguards-ai-research<br/>- Dario Amodei《We Must Pace the Frontier, Part 2》，2026：https://darioamodei.com/post/we-must-pace-the-frontier-part-2<br/>- OpenAI / Kai Chen《Preserving human understanding in the age of superintelligence》，2026：https://openai.com/index/preserving-human-understanding/<br/>- MIT Technology Review《AI’s recursive self-improvement might not come so quickly after all》，2026：https://www.technologyreview.com/2026/08/18/1142188/ai-recursive-self-improvement/<br/>- Jack Clark, Import AI 第 476 期，2026（经 The Rundown、Think Facility 等转引）<br/>- GIGAZINE《Anthropic predicts that self-improving AI will be available by the summer of 2027》，2026：https://www.gigazine.net/gsc_news/en/20261223-anthropic-recursive-self-improvement/</p></div>
+<div style="text-align:center;margin-top:32px;padding-top:20px;border-top:1px dashed #cfe3df;">
+<p style="font-size:13px;color:#9db2ad;margin:0;font-weight:500;">小汪老师的成长观察笔记</p>
+</div>
+</section>
+</body></html>

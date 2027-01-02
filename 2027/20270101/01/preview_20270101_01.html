@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head><title>华为超节点：8192 张卡怎么变成一台机器</title><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https: http: data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/></head><body>
+<h1 style="font-size:1.35em;font-weight:700;color:#1a1a1a;margin:0 0 16px;line-height:1.4;">华为超节点：8192 张卡怎么变成一台机器</h1>
+
+<section style="max-width:677px;margin:0 auto;font-family:'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;color:#333b3d;background:#fbfdfc;padding:0 2px 32px;line-height:1.8;font-size:16px;">
+<div style="border-left:4px solid #2a9d8f;background:#eef6f4;padding:14px 10px;margin:0 0 22px;border-radius:0 8px 8px 0;font-size:16px;color:#334e4a;line-height:1.8;"><p style="margin:0 0 13px;line-height:1.8;">2025 年 9 月 18 日，华为在全联接大会上发布 Atlas 950 SuperPoD，支持 8192 张昇腾卡。轮值董事长徐直军在台上给了一个说法：超节点在物理上由多台机器组成，但逻辑上以一台机器学习、思考、推理。</p>
+<p style="margin:0 0 13px;line-height:1.8;">这句话读起来像是宣传语。可它描述的事情很具体：8192 张加速卡分装在几十甚至上百个机柜里，每一张都有自己的内存，却被当成同一块主板上的部件来用。它凭什么能做到？这样做换来了什么，又付出了什么？</p>
+</div>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">大模型把瓶颈推到了卡与卡之间</h2>
+<p style="margin:0 0 13px;line-height:1.8;">先看一张卡单独训练时会发生什么。大模型的一次训练迭代，前向算完要算梯度，梯度要汇总，参数要更新。当模型大到一张卡装不下，参数被切到很多张卡上，每张卡算完自己那部分，就必须把结果和别人的部分对一遍。这个汇总动作叫 AllReduce。</p>
+<p style="margin:0 0 13px;line-height:1.8;">AllReduce 的通信量有公式：总字节数约为 <img alt="2\frac{N-1}{N}D" data-math="1" src="math_f0718316c7.png" style="display:inline-block;vertical-align:middle;max-height:1.6em;max-width:100%;"/>，其中 <img alt="N" data-math="1" src="math_cc9065153f.png" style="display:inline-block;vertical-align:middle;max-height:1.6em;max-width:100%;"/> 是卡数，<img alt="D" data-math="1" src="math_070213b693.png" style="display:inline-block;vertical-align:middle;max-height:1.6em;max-width:100%;"/> 是参数总字节数。前面那个系数在 <img alt="N" data-math="1" src="math_cc9065153f.png" style="display:inline-block;vertical-align:middle;max-height:1.6em;max-width:100%;"/> 变大时很快趋近 2，跟卡数几乎无关。换成更直白的说法：卡数从 384 涨到 8192，要传的数据量并不跟着涨，但每张卡要等所有人把话说完才能继续下一步。</p>
+<p style="margin:0 0 13px;line-height:1.8;">拿一个具体模型估算一下。假设模型有 7000 亿参数，用 BF16 存，每个参数 2 字节，参数总量约 1.4 TB。AllReduce 一轮的总流量约为 2.8 TB，8192 张卡均摊下来每张约 340 MB。这 340 MB 要多久传完，取决于这张卡走的是什么路。</p>
+<p style="margin:0 0 13px;line-height:1.8;">按 CloudMatrix 384 论文给出的数字，每张 NPU 的单向 UB 带宽约 392 GB/s。340 MB 走这条路，算出来不到 1 毫秒。（这是按满带宽理想传输的粗算，实际会被协议开销、拓扑拥塞拉长，但它给出了数量级。）如果换成普通集群跨机走网卡，按 50 GB/s 也就是 400 Gb/s 的单卡带宽算，同样 340 MB 要 6.8 毫秒，差了将近八倍。</p>
+<p style="margin:0 0 13px;line-height:1.8;">单步差异看着不大，可大模型训练是几十万步的叠加，推理时每生成一个 token 都要走一遍类似的同步。通信从配角变成了决定能不能跑满的主角。</p>
+<p style="margin:0 0 13px;line-height:1.8;"><img alt="配图" src="image_20270101_01_01.jpg" style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:6px;"/></p>
+<p style="margin:-6px 0 20px;font-size:13px;color:#8a857d;line-height:1.6;text-align:center;">图：按 7000 亿参数 BF16 模型、每卡约 340 MB 粗算；为满带宽理想值，实际受协议开销与拓扑拥塞影响</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">把总线拉长，而不是把网络铺大</h2>
+<p style="margin:0 0 13px;line-height:1.8;">要理解超节点的做法，先分清两件事。普通集群里，每台服务器是一个独立系统，卡与卡之间跨机通信走的是网卡和网络协议：数据被切成包，加上协议头，送出去，对面收到再拼回来。这条路适合机器多、距离远的场景，也适合今天绝大多数数据中心。</p>
+<p style="margin:0 0 13px;line-height:1.8;">超节点走的是另一条路。华为在 Atlas 900 A3 SuperPoD 的用户指南里把 LQC 协议描述为「华为缓存一致性互联接口协议，支持多个芯片的紧耦合，极致低时延互联；LQC 可以看做是处理器内部 SoC 总线的向外的直接延伸」。这个说法点出了关键：CPU 内部连接内存和核心的那条总线，被拉长到了机柜之间。</p>
+<p style="margin:0 0 13px;line-height:1.8;">总线与网络包的区别在哪里？总线上的读写是内存语义：处理器发起一次 Load 或 Store，硬件负责把它送到域内任意一个地址，对方的内存被当作自己地址空间里的一段。程序看到的仍然是读写指令，不用先序列化成报文再发送。网络包则是消息语义，每一步都得把数据打包、路由、拆包。</p>
+<p style="margin:0 0 13px;line-height:1.8;">2026 年 7 月世界人工智能大会期间发布的《超节点定义与实践白皮书》把这套要求写成了三条特征：内存语义与统一内存编址、超低时延、超大带宽。其中统一内存编址被看重，因为它让不同机器的内存落进同一个地址空间，任意处理器可以直接读写远端内存。</p>
+<p style="margin:0 0 13px;line-height:1.8;">这就是「一台机器」这个说法的技术来源。它不靠操作系统假装调度，而靠硬件让跨机访问看起来像访问自己的内存。</p>
+<p style="margin:0 0 13px;line-height:1.8;"><img alt="配图" src="image_20270101_01_02.jpg" style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:6px;"/></p>
+<p style="margin:-6px 0 20px;font-size:13px;color:#8a857d;line-height:1.6;text-align:center;">图：超节点用统一内存编址把多台机器纳入同一地址空间；多个超节点再经灵衢或 RoCE 组成集群</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">CloudMatrix 384 是一份能查到的样本</h2>
+<p style="margin:0 0 13px;line-height:1.8;">抽象地讲「统一编址」容易含糊，CloudMatrix 384 是能查到论文的具体版本。论文给出的配置是 384 张昇腾 910C 加 192 颗鲲鹏 CPU，每一个计算节点放 8 张 NPU 和 4 颗 CPU。UB 平面把全部 384 张 NPU 和 192 颗 CPU 做成非阻塞的全对等互联，任意部件之间都能直接通信，不必先绕到某个中心节点。</p>
+<p style="margin:0 0 13px;line-height:1.8;">论文写明这样做的目的：让张量并行、专家并行这类细粒度并行不受节点边界限制，同时支持大模型的专家并行和 KV cache 池化。这两件事在普通集群里都受限于跨机带宽。专家并行要把 token 分发给分布在不同卡上的专家，分发过程是大量小包；KV cache 池化则要求推理时能快速取到别处的缓存。两条都对延迟敏感，而内存语义访问短路的正是延迟。</p>
+<p style="margin:0 0 13px;line-height:1.8;">华为披露的数字是，到 2026 年 9 月，昇腾 910C 超节点已部署超过 1000 套，昇腾 950 超节点规模商用。这套做法已经过了样机阶段。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">规模能买来性能，也要为规模付账</h2>
+<p style="margin:0 0 13px;line-height:1.8;">「用更多芯片补单卡差距」这个说法有出处。第三方分析机构 SemiAnalysis 在 2025 年的估算里写道，CloudMatrix 384 用大约 5 倍数量的昇腾芯片，弥补了单卡性能只有英伟达 Blackwell 约三分之一的差距，整个系统能拿出 300 PFLOPS 的密集 BF16 算力。同一篇分析也算了两边的能耗：前者总功耗约为 GB200 NVL72 的 4.1 倍，每 FLOP 的功耗差约 2.5 倍。</p>
+<p style="margin:0 0 13px;line-height:1.8;">这里要把口径分清。SemiAnalysis 的数字是第三方估算，不是华为官方数据，而且比的是整柜系统，不是单卡。它能支持的结论是有限的：在先进制程受限的条件下，华为选择用芯片数量加互联能力去堆系统级算力；这个选择在能耗上是要还的，只是在中国电力约束相对宽的条件下，能耗不是最紧的那一环。</p>
+<p style="margin:0 0 13px;line-height:1.8;">还有一层账更少被提到：故障域。超节点里所有卡被组织成一台逻辑机器，机器变大之后，坏一张卡影响的范围也变大。8192 张卡里有一张坏了，训练要回滚多少步、要重算多少数据，取决于检查点和容错设计，也取决于这套逻辑机器的拓扑。系统级性能与系统级可靠性在这里必须一起算。</p>
+<p style="margin:0 0 13px;line-height:1.8;">规模的线性扩展还有前提。厂商在发布稿里说，通过统一协议和内存编址，有效算力能随集群规模线性扩展。这是厂商的目标和工作负载口径，不是所有场景都成立的承诺。顺序依赖强、通信占比高的任务，加卡不必然更快；而专家并行、长上下文这类把通信压进内存语义的任务，才最能吃到超节点的好处。判断一个任务适不适合上超节点，先看它的通信模式是不是那种会走小包、要频繁同步的形状。</p>
+<h2 style="font-size:18px;font-weight:700;color:#2f4858;margin:28px 0 12px;line-height:1.5;padding-left:12px;border-left:4px solid #2a9d8f;">光开始替换铜之后，竞争点变了</h2>
+<p style="margin:0 0 13px;line-height:1.8;">到 2026 年 9 月，华为给出的新版本是昇腾 960 超节点。它沿用灵衢的内存统一编址，引入自研的 NPO 光引擎 Hi-ONE，单引擎传输容量 7.2T，整机扩展到 4096 卡，算力为 8 EFLOPS FP8、16 EFLOPS FP4。华为同时说，用 5500 个 Hi-ONE 替代了原本需要的约 48000 个 800G 光模块，功耗降低超过 550 千瓦，系统可用度达到 99.8%。</p>
+<p style="margin:0 0 13px;line-height:1.8;">这几个数字放在一起读，意思就清楚了。卡数不是唯一的瓶颈，机柜里互联本身的开销正在变成一个独立的工程问题：光模块数量决定功耗和散热，功耗决定能塞进多少卡，可靠度决定一台逻辑机器的有效算力。华为在同一场发布会上说，超节点的设计理念包括采用「近铜远光」的互联，靠近交换芯片用铜缆省钱省电，距离远的部分才用光。</p>
+<p style="margin:0 0 13px;line-height:1.8;"><img alt="配图" src="image_20270101_01_03.jpg" style="max-width:100%;height:auto;display:block;margin:16px auto;border-radius:6px;"/></p>
+<p style="margin:-6px 0 20px;font-size:13px;color:#8a857d;line-height:1.6;text-align:center;">图：华为称以 5500 个 Hi-ONE 替代原本约 48000 个 800G 光模块，功耗降低超过 550 kW（数据来源：华为，2026-09-17 昇腾 960 超节点发布稿）</p>
+<p style="margin:0 0 13px;line-height:1.8;">规模的上限也落在这类细节上：交换芯片的端口数、光模块的单通道带宽、铜缆能拉多长、整柜的功耗与散热，以及一张卡故障时回滚的代价。这些约束彼此牵制，没有一项能单独决定极限。</p>
+<div style="background:#eef6f4;border-radius:12px;padding:18px 16px;margin-top:36px;border:1px solid #a9d6cf;">
+<p style="margin:0 0 8px;font-size:15px;font-weight:600;color:#2a7a70;">小结</p>
+<p style="margin:0;font-size:14px;color:#4f6162;line-height:1.85;"><span style="display:block;margin:0 0 13px;line-height:1.8;">回到开头那句定义，判断一个系统是不是超节点，不看它有多少张卡，看卡与卡之间能不能像同一块主板上的部件那样通信。超节点扩大的是「一台机器」的范围，不是机房楼的规模。</span>
+<span style="display:block;margin:0 0 13px;line-height:1.8;">这个范围现在能划到哪里，取决于几条同时收紧的绳子：制程给的单卡性能有多大、光互联在功耗上能省多少、交换芯片的端口密度能不能跟上。2025 年路线图上的 Atlas 960 SuperPoD 曾写到 15488 卡，2026 年实际发布的 960E 是 4096 卡，两组数字不能直接比，因为它们对应的代次、配置与取舍不同。</span>
+<span style="display:block;margin:0 0 13px;line-height:1.8;">对买方来说，判断要不要上超节点，可以先问一个问题：你的任务里，跨机通信占了多少时间？如果答案是大头，超节点值得算一算；如果通信本来就不是瓶颈，普通集群或云上按量付费可能更划算。</span>
+</p>
+</div>
+<div style="background:#f7f6f3;border-radius:8px;padding:12px 14px;margin-top:24px;"><p style="margin:0;font-size:12px;color:#766f68;line-height:1.85;overflow-wrap:anywhere;word-break:break-word;">素材与来源<br/>- 华为《华为发布全球最强算力超节点和集群》，2025：https://www.huawei.com/cn/news/2025/9/hc-lingqu-ai-superpod<br/>- 华为《Atlas 900 A3 SuperPoD 超节点 用户指南》组网拓扑（LQC 定义）：https://support.huawei.com/enterprise/zh/doc/EDOC1100401572/d975beba<br/>- 华为《华为发布全球首个采用NPO的超节点——昇腾960超节点》，2026：https://www.huawei.com/cn/news/2026/9/hc-ascend960-supernode<br/>- 华为《智启新未来，打造智能世界的硅基黑土地》（全联接大会2026主题演讲），2026：https://www.huawei.com/cn/news/2026/9/hc-wang-keynote<br/>- Pengfei Zuo et al.《Serving Large Language Models on Huawei CloudMatrix384》，arXiv:2506.12708，2025：https://arxiv.org/html/2506.12708v2<br/>- SemiAnalysis《Huawei AI CloudMatrix 384 – China's Answer to Nvidia GB200 NVL72》，2025：https://newsletter.semianalysis.com/p/huawei-ai-cloudmatrix-384-chinas-answer-to-nvidia-gb200-nvl72</p></div>
+<div style="text-align:center;margin-top:32px;padding-top:20px;border-top:1px dashed #cfe3df;">
+<p style="font-size:13px;color:#9db2ad;margin:0;font-weight:500;">小汪老师的成长观察笔记</p>
+</div>
+</section>
+</body></html>
